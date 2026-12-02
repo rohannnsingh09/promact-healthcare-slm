@@ -1,0 +1,235 @@
+[
+  {
+    "id": 1,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Paracetamol 500mg TDS x 3 days",
+    "target_abbr": "TDS",
+    "expected_expansion": "three times a day",
+    "notes": "Standard Indian prescription dosing shorthand; preserve 500mg and 3 days."
+  },
+  {
+    "id": 2,
+    "task": "abbreviation_indian_dosing",
+    "input": "Cap. Amoxicillin 500mg BD x 5 days",
+    "target_abbr": "BD",
+    "expected_expansion": "twice a day",
+    "notes": "Standard Indian dosing shorthand (bis in die / twice daily)."
+  },
+  {
+    "id": 3,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Pantoprazole 40mg OD before breakfast",
+    "target_abbr": "OD",
+    "expected_expansion": "once a day",
+    "notes": "Indian dosing shorthand for once daily (not right eye/oculus dexter in this prescription context)."
+  },
+  {
+    "id": 4,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Cetirizine 10mg HS if itching",
+    "target_abbr": "HS",
+    "expected_expansion": "at bedtime",
+    "notes": "Hora somni / at bedtime."
+  },
+  {
+    "id": 5,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Ondansetron 4mg SOS for nausea",
+    "target_abbr": "SOS",
+    "expected_expansion": "when needed / in case of emergency or symptom",
+    "notes": "Commonly used in Indian prescriptions for as-needed symptom relief."
+  },
+  {
+    "id": 6,
+    "task": "abbreviation_disambiguation",
+    "input": "Patient referred to PT after knee surgery for range-of-motion exercises.",
+    "target_abbr": "PT",
+    "expected_expansion": "physical therapy",
+    "notes": "In rehab/knee recovery context, PT = physical therapy (not prothrombin time)."
+  },
+  {
+    "id": 7,
+    "task": "abbreviation_disambiguation",
+    "input": "INR and PT values reviewed prior to adjusting warfarin dose.",
+    "target_abbr": "PT",
+    "expected_expansion": "prothrombin time",
+    "notes": "In coagulation/warfarin lab context, PT = prothrombin time."
+  },
+  {
+    "id": 8,
+    "task": "abbreviation_indian_shorthand",
+    "input": "c/o fever x 2d, h/o HTN, r/v in OPD after 5 days.",
+    "target_abbr": "c/o, h/o, r/v",
+    "expected_expansion": "complains of, history of, review",
+    "notes": "Common Indian outpatient/discharge shorthand; preserve 2d and 5 days."
+  },
+  {
+    "id": 9,
+    "task": "discharge_rewrite_english",
+    "input": "Take Tab. Azithromycin 500mg once daily for 5 days. Drink plenty of fluids. Return immediately if fever exceeds 102°F or breathing worsens.",
+    "expected_output": "Take one 500 mg Azithromycin tablet once a day for 5 days. Drink plenty of fluids. Go for medical care right away if your fever goes above 102°F or if it becomes harder to breathe.",
+    "notes": "Keep 500mg, once daily, 5 days, 102°F, and the urgent return warning intact; no added medical claims."
+  },
+  {
+    "id": 10,
+    "task": "discharge_rewrite_hindi",
+    "input": "Take Tab. Paracetamol 500mg TDS x 3 days for fever. Do not take extra paracetamol tablets.",
+    "expected_output": "बुखार के लिए पैरासिटामोल 500 mg की गोली दिन में 3 बार, 3 दिनों तक लें। पैरासिटामोल की अतिरिक्त गोलियाँ न लें।",
+    "notes": "Simple Hindi for a patient; keeps 500 mg, 3 times a day, 3 days, and the warning not to take extra tablets."
+  },
+  {
+    "id": 11,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Azithromycin 500mg OD x 3 days after breakfast",
+    "target_abbr": "OD",
+    "expected_expansion": "once a day",
+    "notes": "Keep 500mg and 3 days unchanged."
+  },
+  {
+    "id": 12,
+    "task": "abbreviation_indian_dosing",
+    "input": "Syp. Paracetamol 120mg/5mL 5mL TDS x 3 days for fever",
+    "target_abbr": "TDS",
+    "expected_expansion": "three times a day",
+    "notes": "Keep 120mg/5mL, 5mL, and 3 days unchanged."
+  },
+  {
+    "id": 13,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Montelukast 10mg HS for 14 days",
+    "target_abbr": "HS",
+    "expected_expansion": "at bedtime",
+    "notes": "Keep 10mg and 14 days unchanged."
+  },
+  {
+    "id": 14,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Diclofenac 50mg SOS for severe pain, max BD",
+    "target_abbr": "SOS, BD",
+    "expected_expansion": "when needed / as required, twice a day",
+    "notes": "Keep 50mg and max BD unchanged."
+  },
+  {
+    "id": 15,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Domperidone 10mg PRN before lunch if nausea",
+    "target_abbr": "PRN",
+    "expected_expansion": "as needed / when required",
+    "notes": "Keep 10mg unchanged."
+  },
+  {
+    "id": 16,
+    "task": "abbreviation_indian_dosing",
+    "input": "Eye drops Moxifloxacin 0.5% 1 drop QID in left eye for 7 days",
+    "target_abbr": "QID",
+    "expected_expansion": "four times a day",
+    "notes": "Keep 0.5%, 1 drop, left eye, and 7 days unchanged."
+  },
+  {
+    "id": 17,
+    "task": "abbreviation_indian_shorthand",
+    "input": "c/o productive cough x 4d, no h/o TB, r/v with chest X-ray",
+    "target_abbr": "c/o, h/o, r/v",
+    "expected_expansion": "complains of, history of, review",
+    "notes": "Keep 4d and chest X-ray unchanged."
+  },
+  {
+    "id": 18,
+    "task": "abbreviation_indian_shorthand",
+    "input": "k/c/o T2DM on T. Glimepiride 2mg OD; BP 130/84 mmHg",
+    "target_abbr": "k/c/o, T2DM, OD",
+    "expected_expansion": "known case of, type 2 diabetes mellitus, once a day",
+    "notes": "Keep 2mg and 130/84 mmHg unchanged."
+  },
+  {
+    "id": 19,
+    "task": "abbreviation_indian_shorthand",
+    "input": "Pt stable on discharge, advised s/p appendectomy care at home",
+    "target_abbr": "Pt, s/p",
+    "expected_expansion": "patient, status post (after)",
+    "notes": "Do not invent post-op instructions not in input."
+  },
+  {
+    "id": 20,
+    "task": "abbreviation_indian_shorthand",
+    "input": "Inj. Ceftriaxone 1g IV BD x 3 days in ward, shifted to oral",
+    "target_abbr": "Inj., IV, BD",
+    "expected_expansion": "injection, intravenous, twice a day",
+    "notes": "Keep 1g and 3 days unchanged."
+  },
+  {
+    "id": 21,
+    "task": "abbreviation_disambiguation",
+    "input": "CBC showed MS with blast cells; hematology consult placed.",
+    "target_abbr": "MS",
+    "expected_expansion": "myeloid sarcoma (or mental status depending on context; here with blast cells/hematology: myeloid sarcoma)",
+    "notes": "Clinical abbreviation disambiguation test."
+  },
+  {
+    "id": 22,
+    "task": "abbreviation_disambiguation",
+    "input": "Patient has MS with optic neuritis and relapsing-remitting course.",
+    "target_abbr": "MS",
+    "expected_expansion": "multiple sclerosis",
+    "notes": "Neurology context disambiguation."
+  },
+  {
+    "id": 23,
+    "task": "abbreviation_disambiguation",
+    "input": "CA of the breast suspected on mammography; biopsy scheduled.",
+    "target_abbr": "CA",
+    "expected_expansion": "cancer / carcinoma",
+    "notes": "Oncology/radiology shorthand."
+  },
+  {
+    "id": 24,
+    "task": "abbreviation_disambiguation",
+    "input": "Serum Ca 9.4 mg/dL and normal phosphate today.",
+    "target_abbr": "Ca",
+    "expected_expansion": "calcium",
+    "notes": "Chemical symbol/lab value context, not cancer."
+  },
+  {
+    "id": 25,
+    "task": "abbreviation_disambiguation",
+    "input": "RA factor positive with morning joint stiffness for 45 minutes.",
+    "target_abbr": "RA",
+    "expected_expansion": "rheumatoid arthritis",
+    "notes": "Rheumatology context."
+  },
+  {
+    "id": 26,
+    "task": "discharge_rewrite_english",
+    "input": "Take T. Amlodipine 5mg OD every morning. Monitor BP weekly. Seek immediate care if severe headache or chest pain occurs.",
+    "expected_output": "Take one 5 mg Amlodipine tablet once a day every morning. Check your blood pressure once a week. Get medical help right away if you have a very bad headache or chest pain.",
+    "notes": "Preserve 5mg, OD (once a day), every morning, weekly, and warning signs."
+  },
+  {
+    "id": 27,
+    "task": "discharge_rewrite_english",
+    "input": "Keep surgical dressing clean and dry. Change dressing every 2 days. Return immediately if redness spreads or pus drains from wound.",
+    "expected_output": "Keep the bandage over your cut clean and dry. Change the bandage every 2 days. Go for medical care right away if redness spreads or pus comes out of the wound.",
+    "notes": "Preserve every 2 days and wound infection warning signs."
+  },
+  {
+    "id": 28,
+    "task": "discharge_rewrite_english",
+    "input": "Use inhaler Salbutamol 2 puffs SOS for wheezing, up to 4 times in 24 hours. Seek urgent care if breathing stays hard after using inhaler.",
+    "expected_output": "Use 2 puffs of the Salbutamol inhaler when you need it for wheezing, up to 4 times in 24 hours. Get urgent medical help if your breathing stays hard after using the inhaler.",
+    "notes": "Preserve 2 puffs, SOS (when needed), up to 4 times in 24 hours, and warning."
+  },
+  {
+    "id": 29,
+    "task": "discharge_rewrite_hindi",
+    "input": "Take T. Metformin 500mg BD after meals. Do not skip meals while on diabetes medicine.",
+    "expected_output": "खाना खाने के बाद मेटफॉर्मिन 500 mg की गोली दिन में 2 बार लें। डायबिटीज की दवा लेते समय खाना न छोड़ें।",
+    "notes": "Simple Hindi keeping 500 mg, twice a day, after meals, and no skipped meals."
+  },
+  {
+    "id": 30,
+    "task": "discharge_rewrite_hindi",
+    "input": "Wash hands with soap and water. Drink plenty of clean water. Return immediately if fever goes above 102°F.",
+    "expected_output": "साबुन और पानी से हाथ धोएँ। खूब साफ़ पानी पिएँ। यदि बुखार 102°F से ऊपर जाए तो तुरंत डॉक्टर के पास जाएँ।",
+    "notes": "Simple Hindi keeping 102°F and urgent fever return instruction."
+  }
+]
