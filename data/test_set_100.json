@@ -231,5 +231,535 @@
     "input": "Wash hands with soap and water. Drink plenty of clean water. Return immediately if fever goes above 102°F.",
     "expected_output": "साबुन और पानी से हाथ धोएँ। खूब साफ़ पानी पिएँ। यदि बुखार 102°F से ऊपर जाए तो तुरंत डॉक्टर के पास जाएँ।",
     "notes": "Simple Hindi keeping 102°F and urgent fever return instruction."
+  },
+  {
+    "id": 31,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Cefixime 200mg BD x 5 days after food",
+    "target_abbr": "BD",
+    "expected_expansion": "twice a day",
+    "notes": "Keep 200mg and 5 days unchanged."
+  },
+  {
+    "id": 32,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Pantoprazole 40mg OD empty stomach in morning",
+    "target_abbr": "OD",
+    "expected_expansion": "once a day",
+    "notes": "Keep 40mg and empty stomach morning timing."
+  },
+  {
+    "id": 33,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Levocetirizine 5mg HS for 7 days",
+    "target_abbr": "HS",
+    "expected_expansion": "at bedtime",
+    "notes": "Keep 5mg and 7 days unchanged."
+  },
+  {
+    "id": 34,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Paracetamol 650mg SOS if fever > 100.4F, max TDS",
+    "target_abbr": "SOS, TDS",
+    "expected_expansion": "when needed, three times a day",
+    "notes": "Keep 650mg, 100.4F, and max three times a day."
+  },
+  {
+    "id": 35,
+    "task": "abbreviation_indian_dosing",
+    "input": "Cap. Omeprazole 20mg BD 30 mins before breakfast and dinner",
+    "target_abbr": "BD",
+    "expected_expansion": "twice a day",
+    "notes": "Keep 20mg, 30 mins, and before breakfast and dinner."
+  },
+  {
+    "id": 36,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Atorvastatin 20mg HS daily",
+    "target_abbr": "HS",
+    "expected_expansion": "at bedtime",
+    "notes": "Keep 20mg and daily unchanged."
+  },
+  {
+    "id": 37,
+    "task": "abbreviation_indian_dosing",
+    "input": "Syp. Ambroxol 5mL TDS x 5 days for cough",
+    "target_abbr": "TDS",
+    "expected_expansion": "three times a day",
+    "notes": "Keep 5mL and 5 days unchanged."
+  },
+  {
+    "id": 38,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Dicyclomine 10mg SOS for abdominal pain",
+    "target_abbr": "SOS",
+    "expected_expansion": "when needed / as required",
+    "notes": "Keep 10mg unchanged."
+  },
+  {
+    "id": 39,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Telmisartan 40mg OD in the morning",
+    "target_abbr": "OD",
+    "expected_expansion": "once a day",
+    "notes": "Keep 40mg and morning timing."
+  },
+  {
+    "id": 40,
+    "task": "abbreviation_indian_dosing",
+    "input": "Ear drops Ofloxacin 0.3% 3 drops TDS in right ear x 5 days",
+    "target_abbr": "TDS",
+    "expected_expansion": "three times a day",
+    "notes": "Keep 0.3%, 3 drops, right ear, and 5 days."
+  },
+  {
+    "id": 41,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Metformin XR 1000mg OD with dinner",
+    "target_abbr": "OD",
+    "expected_expansion": "once a day",
+    "notes": "Keep 1000mg and with dinner."
+  },
+  {
+    "id": 42,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Tramadol 50mg PRN for severe pain, not to exceed QID",
+    "target_abbr": "PRN, QID",
+    "expected_expansion": "as needed, four times a day",
+    "notes": "Keep 50mg and max four times a day."
+  },
+  {
+    "id": 43,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Folic Acid 5mg OD daily x 30 days",
+    "target_abbr": "OD",
+    "expected_expansion": "once a day",
+    "notes": "Keep 5mg and 30 days unchanged."
+  },
+  {
+    "id": 44,
+    "task": "abbreviation_indian_dosing",
+    "input": "Gel Diclofenac apply BD over affected knee x 7 days",
+    "target_abbr": "BD",
+    "expected_expansion": "twice a day",
+    "notes": "Keep affected knee and 7 days unchanged."
+  },
+  {
+    "id": 45,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Lorazepam 0.5mg HS if insomnia",
+    "target_abbr": "HS",
+    "expected_expansion": "at bedtime",
+    "notes": "Keep 0.5mg unchanged."
+  },
+  {
+    "id": 46,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Ranitidine 150mg BD before meals x 10 days",
+    "target_abbr": "BD",
+    "expected_expansion": "twice a day",
+    "notes": "Keep 150mg, before meals, and 10 days."
+  },
+  {
+    "id": 47,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Prednisolone 10mg TDS x 3 days then taper",
+    "target_abbr": "TDS",
+    "expected_expansion": "three times a day",
+    "notes": "Keep 10mg and 3 days unchanged."
+  },
+  {
+    "id": 48,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Ibuprofen 400mg SOS after food for body ache",
+    "target_abbr": "SOS",
+    "expected_expansion": "when needed / as required",
+    "notes": "Keep 400mg and after food."
+  },
+  {
+    "id": 49,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Clopidogrel 75mg OD daily",
+    "target_abbr": "OD",
+    "expected_expansion": "once a day",
+    "notes": "Keep 75mg and daily unchanged."
+  },
+  {
+    "id": 50,
+    "task": "abbreviation_indian_dosing",
+    "input": "T. Ondansetron 4mg TDS x 2 days for vomiting",
+    "target_abbr": "TDS",
+    "expected_expansion": "three times a day",
+    "notes": "Keep 4mg and 2 days unchanged."
+  },
+  {
+    "id": 51,
+    "task": "abbreviation_disambiguation",
+    "input": "PT started in ward for chest physiotherapy after pneumonia.",
+    "target_abbr": "PT",
+    "expected_expansion": "physical therapy",
+    "notes": "Chest physiotherapy context."
+  },
+  {
+    "id": 52,
+    "task": "abbreviation_disambiguation",
+    "input": "Coagulation panel ordered: PT and INR elevated.",
+    "target_abbr": "PT",
+    "expected_expansion": "prothrombin time",
+    "notes": "Coagulation lab context."
+  },
+  {
+    "id": 53,
+    "task": "abbreviation_disambiguation",
+    "input": "c/o loose motions x 3d, no dehydration signs, r/v after 2 days.",
+    "target_abbr": "c/o, r/v",
+    "expected_expansion": "complains of, review",
+    "notes": "Keep 3d and 2 days unchanged."
+  },
+  {
+    "id": 54,
+    "task": "abbreviation_disambiguation",
+    "input": "k/c/o HTN and CAD on medical management; stable at discharge.",
+    "target_abbr": "k/c/o, HTN, CAD",
+    "expected_expansion": "known case of, hypertension, coronary artery disease",
+    "notes": "Do not invent extra diagnoses."
+  },
+  {
+    "id": 55,
+    "task": "abbreviation_disambiguation",
+    "input": "s/p laparoscopic cholecystectomy; diet advanced to soft solids.",
+    "target_abbr": "s/p",
+    "expected_expansion": "status post (after)",
+    "notes": "Keep diet details exact."
+  },
+  {
+    "id": 56,
+    "task": "abbreviation_disambiguation",
+    "input": "Abdominal US showed cholelithiasis without acute cholecystitis.",
+    "target_abbr": "US",
+    "expected_expansion": "ultrasound",
+    "notes": "Imaging context."
+  },
+  {
+    "id": 57,
+    "task": "abbreviation_disambiguation",
+    "input": "BP 160/100 mmHg on arrival; started antihypertensive therapy.",
+    "target_abbr": "BP",
+    "expected_expansion": "blood pressure",
+    "notes": "Keep 160/100 mmHg exact."
+  },
+  {
+    "id": 58,
+    "task": "abbreviation_disambiguation",
+    "input": "ABG showed mild metabolic acidosis; repeat ABG in 6 hours.",
+    "target_abbr": "ABG",
+    "expected_expansion": "arterial blood gas",
+    "notes": "Keep 6 hours exact."
+  },
+  {
+    "id": 59,
+    "task": "abbreviation_disambiguation",
+    "input": "ECG showed normal sinus rhythm with no acute ST changes.",
+    "target_abbr": "ECG",
+    "expected_expansion": "electrocardiogram",
+    "notes": "Cardiac rhythm context."
+  },
+  {
+    "id": 60,
+    "task": "abbreviation_disambiguation",
+    "input": "CXR PA view clear; no consolidation or pleural effusion.",
+    "target_abbr": "CXR",
+    "expected_expansion": "chest X-ray",
+    "notes": "Chest imaging context."
+  },
+  {
+    "id": 61,
+    "task": "abbreviation_disambiguation",
+    "input": "DM2 with HbA1c 8.4%; advised diet, exercise, and OPD follow-up.",
+    "target_abbr": "DM2, OPD",
+    "expected_expansion": "type 2 diabetes mellitus, outpatient department",
+    "notes": "Keep HbA1c 8.4% exact."
+  },
+  {
+    "id": 62,
+    "task": "abbreviation_disambiguation",
+    "input": "h/o asthma since childhood; using MDI Budesonide daily.",
+    "target_abbr": "h/o, MDI",
+    "expected_expansion": "history of, metered-dose inhaler",
+    "notes": "Do not change inhaler details."
+  },
+  {
+    "id": 63,
+    "task": "abbreviation_disambiguation",
+    "input": "LFT and RFT within normal limits prior to discharge.",
+    "target_abbr": "LFT, RFT",
+    "expected_expansion": "liver function test, renal function test",
+    "notes": "Lab panel abbreviations."
+  },
+  {
+    "id": 64,
+    "task": "abbreviation_disambiguation",
+    "input": "CBC showed Hb 11.2 g/dL, WBC 7,800/uL, platelets 2.4 lakh/uL.",
+    "target_abbr": "CBC, Hb",
+    "expected_expansion": "complete blood count, hemoglobin",
+    "notes": "Keep all lab numbers exact."
+  },
+  {
+    "id": 65,
+    "task": "abbreviation_disambiguation",
+    "input": "URI symptoms for 2 days; symptomatic care advised, r/v if fever.",
+    "target_abbr": "URI, r/v",
+    "expected_expansion": "upper respiratory infection, review",
+    "notes": "Keep 2 days exact."
+  },
+  {
+    "id": 66,
+    "task": "abbreviation_disambiguation",
+    "input": "UTI diagnosed; started oral antibiotics per sensitivity report.",
+    "target_abbr": "UTI",
+    "expected_expansion": "urinary tract infection",
+    "notes": "Do not invent antibiotic name/dose."
+  },
+  {
+    "id": 67,
+    "task": "abbreviation_disambiguation",
+    "input": "SOB on exertion for 1 week; cardiology review advised.",
+    "target_abbr": "SOB",
+    "expected_expansion": "shortness of breath",
+    "notes": "Keep 1 week exact."
+  },
+  {
+    "id": 68,
+    "task": "abbreviation_disambiguation",
+    "input": "N/V resolved after antiemetic therapy; tolerating oral feeds.",
+    "target_abbr": "N/V",
+    "expected_expansion": "nausea and vomiting",
+    "notes": "Keep oral feeds status exact."
+  },
+  {
+    "id": 69,
+    "task": "abbreviation_disambiguation",
+    "input": "GA on admission; extubated smoothly after 4 hours.",
+    "target_abbr": "GA",
+    "expected_expansion": "general anesthesia",
+    "notes": "Keep 4 hours exact."
+  },
+  {
+    "id": 70,
+    "task": "abbreviation_disambiguation",
+    "input": "F/U in surgical OPD after 7 days for suture removal.",
+    "target_abbr": "F/U, OPD",
+    "expected_expansion": "follow-up, outpatient department",
+    "notes": "Keep 7 days exact."
+  },
+  {
+    "id": 71,
+    "task": "discharge_rewrite_english",
+    "input": "Take T. Cefixime 200mg BD x 5 days after meals. Complete the full course. Return immediately if rash or swelling of face occurs.",
+    "expected_output": "Take one 200 mg Cefixime tablet twice a day after meals for 5 days. Finish all the tablets. Get medical help right away if you get a rash or swelling on your face.",
+    "notes": "Preserve 200mg, twice a day, after meals, 5 days, and warning."
+  },
+  {
+    "id": 72,
+    "task": "discharge_rewrite_english",
+    "input": "Keep wound dry for 48 hours. Do not soak in bath. Seek urgent care if fever > 101°F or foul discharge appears.",
+    "expected_output": "Keep your wound dry for 48 hours. Do not soak in a bath. Get medical help right away if your fever goes above 101°F or bad-smelling fluid comes out.",
+    "notes": "Preserve 48 hours, no bath soaking, 101°F, and discharge warning."
+  },
+  {
+    "id": 73,
+    "task": "discharge_rewrite_english",
+    "input": "Take T. Pantoprazole 40mg OD before breakfast for 14 days. Avoid spicy and oily foods.",
+    "expected_output": "Take one 40 mg Pantoprazole tablet once a day before breakfast for 14 days. Stay away from spicy and oily foods.",
+    "notes": "Preserve 40mg, once a day, before breakfast, 14 days."
+  },
+  {
+    "id": 74,
+    "task": "discharge_rewrite_english",
+    "input": "Drink oral rehydration fluid after each loose stool. Return immediately if unable to keep fluids down or dizzy on standing.",
+    "expected_output": "Drink oral rehydration fluid after each loose stool. Go for medical care right away if you cannot keep liquids down or feel dizzy when standing up.",
+    "notes": "Preserve ORS after each loose stool and both urgent warnings."
+  },
+  {
+    "id": 75,
+    "task": "discharge_rewrite_english",
+    "input": "Check blood sugar before breakfast twice a week. Take T. Metformin 500mg BD with meals. Seek care if sweating, shaking, or confusion occurs.",
+    "expected_output": "Check your blood sugar before breakfast twice a week. Take one 500 mg Metformin tablet twice a day with meals. Get help if you feel sweaty, shaky, or confused.",
+    "notes": "Preserve twice a week, 500mg, twice a day, with meals, and low-sugar signs."
+  },
+  {
+    "id": 76,
+    "task": "discharge_rewrite_english",
+    "input": "Rest leg with pillow elevation when sitting. Walk short distances every 2 hours while awake. Return immediately if calf swelling or chest pain happens.",
+    "expected_output": "Rest your leg propped up on a pillow when sitting. Take short walks every 2 hours while awake. Get medical help right away if your lower leg swells or you have chest pain.",
+    "notes": "Preserve pillow elevation, every 2 hours, calf swelling, and chest pain."
+  },
+  {
+    "id": 77,
+    "task": "discharge_rewrite_english",
+    "input": "Use nasal saline spray BD for 5 days. Do not blow nose forcefully. Seek care if severe headache or vision change occurs.",
+    "expected_output": "Use saline nasal spray twice a day for 5 days. Do not blow your nose hard. Get medical help if you have a bad headache or change in your vision.",
+    "notes": "Preserve twice a day, 5 days, gentle nose blowing, and warnings."
+  },
+  {
+    "id": 78,
+    "task": "discharge_rewrite_english",
+    "input": "Take T. Paracetamol 650mg SOS for fever above 100.4°F, at most 3 times in 24 hours. Do not exceed daily limit.",
+    "expected_output": "Take one 650 mg Paracetamol tablet when needed for fever above 100.4°F, no more than 3 times in 24 hours. Do not take more than this limit.",
+    "notes": "Preserve 650mg, 100.4°F, max 3 times in 24 hours, and limit warning."
+  },
+  {
+    "id": 79,
+    "task": "discharge_rewrite_english",
+    "input": "Eat soft, low-fiber foods for 3 days. Drink plenty of water. Return immediately if severe belly pain or blood in stool occurs.",
+    "expected_output": "Eat soft foods that are low in fiber for 3 days. Drink plenty of water. Get medical care right away if you have bad belly pain or blood in your stool.",
+    "notes": "Preserve soft low-fiber foods, 3 days, water, and red-flag symptoms."
+  },
+  {
+    "id": 80,
+    "task": "discharge_rewrite_english",
+    "input": "Take T. Atorvastatin 10mg HS every night. Visit clinic for repeat lab test in 6 weeks.",
+    "expected_output": "Take one 10 mg Atorvastatin tablet at bedtime every night. Visit the clinic for a follow-up lab test in 6 weeks.",
+    "notes": "Preserve 10mg, at bedtime, every night, and 6 weeks."
+  },
+  {
+    "id": 81,
+    "task": "discharge_rewrite_english",
+    "input": "Rinse mouth with warm salt water after meals. Avoid very hot or hard foods for 2 days.",
+    "expected_output": "Rinse your mouth with warm salt water after meals. Do not eat very hot or hard foods for 2 days.",
+    "notes": "Preserve warm salt water after meals, no hot/hard foods, and 2 days."
+  },
+  {
+    "id": 82,
+    "task": "discharge_rewrite_english",
+    "input": "Apply prescribed eye drops 1 drop QID in right eye for 7 days. Wait 5 minutes between different eye drops.",
+    "expected_output": "Put 1 drop of the prescribed eye drops in your right eye four times a day for 7 days. Wait 5 minutes before using another eye drop.",
+    "notes": "Preserve 1 drop, four times a day, right eye, 7 days, and 5 minutes."
+  },
+  {
+    "id": 83,
+    "task": "discharge_rewrite_english",
+    "input": "Wear support belt during daytime walking for 2 weeks. Remove while sleeping. Seek care if numbness or tingling worsens.",
+    "expected_output": "Wear your support belt while walking during the day for 2 weeks. Take it off when sleeping. Get medical help if numbness or tingling gets worse.",
+    "notes": "Preserve daytime walking, 2 weeks, remove while sleeping, and warning."
+  },
+  {
+    "id": 84,
+    "task": "discharge_rewrite_english",
+    "input": "Follow up in OPD after 7 days with discharge summary. Continue current medicines until then.",
+    "expected_output": "Come back to the outpatient clinic after 7 days with your discharge summary. Keep taking your current medicines until that visit.",
+    "notes": "Preserve OPD after 7 days, discharge summary, and continue current meds."
+  },
+  {
+    "id": 85,
+    "task": "discharge_rewrite_english",
+    "input": "Avoid lifting heavy objects over 5 kg for 4 weeks. Return immediately if incision opens or heavy bleeding starts.",
+    "expected_output": "Do not lift heavy things over 5 kg for 4 weeks. Get medical help right away if your cut opens or heavy bleeding starts.",
+    "notes": "Preserve 5 kg limit, 4 weeks, and incision/bleeding warnings."
+  },
+  {
+    "id": 86,
+    "task": "discharge_rewrite_hindi",
+    "input": "Take T. Cefixime 200mg BD x 5 days after meals. Return immediately if rash or breathing trouble occurs.",
+    "expected_output": "खाना खाने के बाद सेफ़िक्सिम 200 mg की गोली दिन में 2 बार, 5 दिनों तक लें। यदि चकत्ते या साँस लेने में तकलीफ़ हो तो तुरंत डॉक्टर के पास जाएँ।",
+    "notes": "Preserve 200 mg, twice a day, 5 days, and rash/breathing warning in Hindi."
+  },
+  {
+    "id": 87,
+    "task": "discharge_rewrite_hindi",
+    "input": "Drink ORS after loose stools. Return immediately if fever > 102°F or repeated vomiting occurs.",
+    "expected_output": "दस्त के बाद ORS पिएँ। यदि बुखार 102°F से अधिक हो या बार-बार उल्टी हो तो तुरंत डॉक्टर के पास जाएँ।",
+    "notes": "Preserve ORS, 102°F, and repeated vomiting warning in Hindi."
+  },
+  {
+    "id": 88,
+    "task": "discharge_rewrite_hindi",
+    "input": "Take T. Pantoprazole 40mg OD before breakfast for 14 days. Avoid spicy food.",
+    "expected_output": "नाश्ते से पहले पैंटोप्राज़ोल 40 mg की गोली दिन में 1 बार, 14 दिनों तक लें। मसालेदार खाना न खाएँ।",
+    "notes": "Preserve 40 mg, once a day, before breakfast, 14 days, and spicy food note."
+  },
+  {
+    "id": 89,
+    "task": "discharge_rewrite_hindi",
+    "input": "Keep dressing clean and dry. Change every 2 days. Seek urgent care if redness increases or pus comes out.",
+    "expected_output": "पट्टी को साफ़ और सूखा रखें। हर 2 दिन में पट्टी बदलें। यदि लाली बढ़े या मवाद निकले तो तुरंत इलाज के लिए जाएँ।",
+    "notes": "Preserve clean/dry dressing, every 2 days, and redness/pus warning."
+  },
+  {
+    "id": 90,
+    "task": "discharge_rewrite_hindi",
+    "input": "Take T. Atorvastatin 10mg HS daily. Do not stop without doctor advice.",
+    "expected_output": "रोज़ रात को सोते समय एटोरवास्टेटिन 10 mg की गोली लें। डॉक्टर की सलाह के बिना इसे बंद न करें।",
+    "notes": "Preserve 10 mg, bedtime/daily, and do not stop without advice."
+  },
+  {
+    "id": 91,
+    "task": "discharge_rewrite_hindi",
+    "input": "Check BP once a week. Take T. Amlodipine 5mg OD in morning. Seek care if chest pain or severe headache happens.",
+    "expected_output": "हफ़्ते में एक बार BP जाँचें। सुबह एम्लोडिपिन 5 mg की गोली दिन में 1 बार लें। सीने में दर्द या तेज़ सिरदर्द हो तो तुरंत दिखाएँ।",
+    "notes": "Preserve weekly BP, 5 mg, once a day morning, and chest pain/headache warning."
+  },
+  {
+    "id": 92,
+    "task": "discharge_rewrite_hindi",
+    "input": "Drink plenty of clean water. Take T. Paracetamol 500mg SOS for fever, max TDS.",
+    "expected_output": "खूब साफ़ पानी पिएँ। बुखार होने पर पैरासिटामोल 500 mg की गोली ज़रूरत पड़ने पर लें, दिन में अधिकतम 3 बार से ज़्यादा नहीं।",
+    "notes": "Preserve water, 500 mg, SOS, and max 3 times/day in Hindi."
+  },
+  {
+    "id": 93,
+    "task": "discharge_rewrite_hindi",
+    "input": "Do not skip meals while taking diabetes tablets. Keep glucose candy handy.",
+    "expected_output": "डायबिटीज की गोलियाँ लेते समय खाना न छोड़ें। ग्लूकोज़ या मीठी चीज़ पास रखें।",
+    "notes": "Preserve no skipped meals and glucose/sweet nearby in Hindi."
+  },
+  {
+    "id": 94,
+    "task": "discharge_rewrite_hindi",
+    "input": "Follow up in OPD after 7 days with reports. Bring all current medicines.",
+    "expected_output": "7 दिन बाद अपनी रिपोर्ट के साथ OPD में दिखाने आएँ। सभी मौजूदा दवाइयाँ साथ लाएँ।",
+    "notes": "Preserve 7 days, OPD with reports, and bring current medicines."
+  },
+  {
+    "id": 95,
+    "task": "discharge_rewrite_hindi",
+    "input": "Wash hands with soap and water frequently. Avoid crowded places if feeling weak.",
+    "expected_output": "साबुन और पानी से बार-बार हाथ धोएँ। कमज़ोरी महसूस हो तो भीड़भाड़ वाली जगहों से बचें।",
+    "notes": "Preserve soap/water handwashing and avoiding crowds if weak."
+  },
+  {
+    "id": 96,
+    "task": "discharge_rewrite_hindi",
+    "input": "Take T. Levocetirizine 5mg HS for 5 days. May cause mild drowsiness.",
+    "expected_output": "5 दिनों तक रात को सोते समय लिवोसेटिरीज़िन 5 mg की गोली लें। इससे हल्की नींद या सुस्ती आ सकती है।",
+    "notes": "Preserve 5 mg, bedtime, 5 days, and mild drowsiness note."
+  },
+  {
+    "id": 97,
+    "task": "discharge_rewrite_hindi",
+    "input": "Use inhaler 2 puffs when wheezing occurs, up to 4 times in 24 hours. Seek urgent help if breathing remains hard.",
+    "expected_output": "घरघराहट होने पर इनहेलर के 2 पफ लें, 24 घंटों में अधिकतम 4 बार तक। साँस लेने में परेशानी बनी रहे तो तुरंत मदद लें।",
+    "notes": "Preserve 2 puffs, max 4 times in 24 hours, and urgent breathing warning."
+  },
+  {
+    "id": 98,
+    "task": "discharge_rewrite_hindi",
+    "input": "Eat light, non-spicy meals for 2 days. Avoid alcohol and smoking.",
+    "expected_output": "2 दिनों तक हल्का और कम मसालेदार खाना खाएँ। शराब और धूम्रपान से बचें।",
+    "notes": "Preserve light non-spicy meals, 2 days, no alcohol/smoking."
+  },
+  {
+    "id": 99,
+    "task": "discharge_rewrite_hindi",
+    "input": "Elevate injured foot on pillow while resting. Return immediately if toes turn pale or cold.",
+    "expected_output": "आराम करते समय चोटिल पैर को तकिये पर ऊँचा रखें। यदि पैर की उंगलियाँ पीली या ठंडी पड़ें तो तुरंत डॉक्टर के पास जाएँ।",
+    "notes": "Preserve pillow elevation and pale/cold toes warning."
+  },
+  {
+    "id": 100,
+    "task": "discharge_rewrite_hindi",
+    "input": "Complete full antibiotic course of 5 days even if feeling better in 2 days.",
+    "expected_output": "2 दिन में ठीक लगने पर भी एंटीबायोटिक का पूरा 5 दिन का कोर्स पूरा करें।",
+    "notes": "Preserve full 5-day course even if feeling better in 2 days."
   }
 ]
