@@ -1,0 +1,1826 @@
+{
+  "baseline_3_rule": {
+    "model_id": "rule_dictionary_baseline",
+    "avg_score": 0.75,
+    "peak_vram_gb": 0.0,
+    "seconds": 0.1,
+    "rows": [
+      {
+        "id": 1,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "three times a day"
+      },
+      {
+        "id": 2,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "twice a day"
+      },
+      {
+        "id": 3,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "once a day"
+      },
+      {
+        "id": 4,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "at bedtime"
+      },
+      {
+        "id": 5,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "when needed"
+      },
+      {
+        "id": 6,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "physical therapy"
+      },
+      {
+        "id": 7,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "physical therapy"
+      },
+      {
+        "id": 8,
+        "task": "abbreviation_indian_shorthand",
+        "score": 1.0,
+        "pred": "complains of, history of, review"
+      },
+      {
+        "id": 9,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take Tab. Azithromycin 500mg once daily for 5 days. Drink plenty of fluids. Return immediately if fever exceeds 102°F or breathing worsens."
+      },
+      {
+        "id": 10,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Take Tab. Paracetamol 500mg three times a day x 3 days for fever. Do not take extra paracetamol tablets."
+      },
+      {
+        "id": 11,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "once a day"
+      },
+      {
+        "id": 12,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "three times a day"
+      },
+      {
+        "id": 13,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "at bedtime"
+      },
+      {
+        "id": 14,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "when needed, twice a day"
+      },
+      {
+        "id": 15,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "as needed"
+      },
+      {
+        "id": 16,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "four times a day"
+      },
+      {
+        "id": 17,
+        "task": "abbreviation_indian_shorthand",
+        "score": 1.0,
+        "pred": "complains of, history of, review"
+      },
+      {
+        "id": 18,
+        "task": "abbreviation_indian_shorthand",
+        "score": 1.0,
+        "pred": "known case of, type 2 diabetes mellitus, once a day"
+      },
+      {
+        "id": 19,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.0,
+        "pred": "physical therapy, status post"
+      },
+      {
+        "id": 20,
+        "task": "abbreviation_indian_shorthand",
+        "score": 1.0,
+        "pred": "injection, intravenous, twice a day"
+      },
+      {
+        "id": 21,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "multiple sclerosis"
+      },
+      {
+        "id": 22,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "multiple sclerosis"
+      },
+      {
+        "id": 23,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "cancer"
+      },
+      {
+        "id": 24,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "cancer"
+      },
+      {
+        "id": 25,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "rheumatoid arthritis"
+      },
+      {
+        "id": 26,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Amlodipine 5mg once a day every morning. Monitor blood pressure weekly. Seek immediate care if severe headache or chest pain occurs."
+      },
+      {
+        "id": 27,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Keep surgical dressing clean and dry. Change dressing every 2 days. Return immediately if redness spreads or pus drains from wound."
+      },
+      {
+        "id": 28,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Use inhaler Salbutamol 2 puffs when needed for wheezing, up to 4 times in 24 hours. Seek urgent care if breathing stays hard after using inhaler."
+      },
+      {
+        "id": 29,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Take T. Metformin 500mg twice a day after meals. Do not skip meals while on diabetes medicine."
+      },
+      {
+        "id": 30,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Wash hands with soap and water. Drink plenty of clean water. Return immediately if fever goes above 102°F."
+      },
+      {
+        "id": 31,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "twice a day"
+      },
+      {
+        "id": 32,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "once a day"
+      },
+      {
+        "id": 33,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "at bedtime"
+      },
+      {
+        "id": 34,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "when needed, three times a day"
+      },
+      {
+        "id": 35,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "twice a day"
+      },
+      {
+        "id": 36,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "at bedtime"
+      },
+      {
+        "id": 37,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "three times a day"
+      },
+      {
+        "id": 38,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "when needed"
+      },
+      {
+        "id": 39,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "once a day"
+      },
+      {
+        "id": 40,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "three times a day"
+      },
+      {
+        "id": 41,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "once a day"
+      },
+      {
+        "id": 42,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "as needed, four times a day"
+      },
+      {
+        "id": 43,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "once a day"
+      },
+      {
+        "id": 44,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "twice a day"
+      },
+      {
+        "id": 45,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "at bedtime"
+      },
+      {
+        "id": 46,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "twice a day"
+      },
+      {
+        "id": 47,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "three times a day"
+      },
+      {
+        "id": 48,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "when needed"
+      },
+      {
+        "id": 49,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "once a day"
+      },
+      {
+        "id": 50,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "three times a day"
+      },
+      {
+        "id": 51,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "physical therapy"
+      },
+      {
+        "id": 52,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "physical therapy"
+      },
+      {
+        "id": 53,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "complains of, review"
+      },
+      {
+        "id": 54,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "known case of, hypertension, coronary artery disease"
+      },
+      {
+        "id": 55,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "status post"
+      },
+      {
+        "id": 56,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "us"
+      },
+      {
+        "id": 57,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "blood pressure"
+      },
+      {
+        "id": 58,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "arterial blood gas"
+      },
+      {
+        "id": 59,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "electrocardiogram"
+      },
+      {
+        "id": 60,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "chest x-ray"
+      },
+      {
+        "id": 61,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "type 2 diabetes mellitus, outpatient department"
+      },
+      {
+        "id": 62,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "history of, metered-dose inhaler"
+      },
+      {
+        "id": 63,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "liver function test, renal function test"
+      },
+      {
+        "id": 64,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "complete blood count, hemoglobin"
+      },
+      {
+        "id": 65,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "upper respiratory infection, review"
+      },
+      {
+        "id": 66,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "urinary tract infection"
+      },
+      {
+        "id": 67,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "shortness of breath"
+      },
+      {
+        "id": 68,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "nausea and vomiting"
+      },
+      {
+        "id": 69,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "general anesthesia"
+      },
+      {
+        "id": 70,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "follow-up, outpatient department"
+      },
+      {
+        "id": 71,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Cefixime 200mg twice a day x 5 days after meals. Complete the full course. Return immediately if rash or swelling of face occurs."
+      },
+      {
+        "id": 72,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Keep wound dry for 48 hours. Do not soak in bath. Seek urgent care if fever > 101°F or foul discharge appears."
+      },
+      {
+        "id": 73,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Pantoprazole 40mg once a day before breakfast for 14 days. Avoid spicy and oily foods."
+      },
+      {
+        "id": 74,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Drink oral rehydration fluid after each loose stool. Return immediately if unable to keep fluids down or dizzy on standing."
+      },
+      {
+        "id": 75,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Check blood sugar before breakfast twice a week. Take T. Metformin 500mg twice a day with meals. Seek care if sweating, shaking, or confusion occurs."
+      },
+      {
+        "id": 76,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Rest leg with pillow elevation when sitting. Walk short distances every 2 hours while awake. Return immediately if calf swelling or chest pain happens."
+      },
+      {
+        "id": 77,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Use nasal saline spray twice a day for 5 days. Do not blow nose forcefully. Seek care if severe headache or vision change occurs."
+      },
+      {
+        "id": 78,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Paracetamol 650mg when needed for fever above 100.4°F, at most 3 times in 24 hours. Do not exceed daily limit."
+      },
+      {
+        "id": 79,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Eat soft, low-fiber foods for 3 days. Drink plenty of water. Return immediately if severe belly pain or blood in stool occurs."
+      },
+      {
+        "id": 80,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Atorvastatin 10mg at bedtime every night. Visit clinic for repeat lab test in 6 weeks."
+      },
+      {
+        "id": 81,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Rinse mouth with warm salt water after meals. Avoid very hot or hard foods for 2 days."
+      },
+      {
+        "id": 82,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Apply prescribed eye drops 1 drop four times a day in right eye for 7 days. Wait 5 minutes between different eye drops."
+      },
+      {
+        "id": 83,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Wear support belt during daytime walking for 2 weeks. Remove while sleeping. Seek care if numbness or tingling worsens."
+      },
+      {
+        "id": 84,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Follow up in outpatient department after 7 days with discharge summary. Continue current medicines until then."
+      },
+      {
+        "id": 85,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Avoid lifting heavy objects over 5 kg for 4 weeks. Return immediately if incision opens or heavy bleeding starts."
+      },
+      {
+        "id": 86,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Take T. Cefixime 200mg twice a day x 5 days after meals. Return immediately if rash or breathing trouble occurs."
+      },
+      {
+        "id": 87,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Drink ORS after loose stools. Return immediately if fever > 102°F or repeated vomiting occurs."
+      },
+      {
+        "id": 88,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Take T. Pantoprazole 40mg once a day before breakfast for 14 days. Avoid spicy food."
+      },
+      {
+        "id": 89,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Keep dressing clean and dry. Change every 2 days. Seek urgent care if redness increases or pus comes out."
+      },
+      {
+        "id": 90,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Take T. Atorvastatin 10mg at bedtime daily. Do not stop without doctor advice."
+      },
+      {
+        "id": 91,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Check blood pressure once a week. Take T. Amlodipine 5mg once a day in morning. Seek care if chest pain or severe headache happens."
+      },
+      {
+        "id": 92,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Drink plenty of clean water. Take T. Paracetamol 500mg when needed for fever, max three times a day."
+      },
+      {
+        "id": 93,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Do not skip meals while taking diabetes tablets. Keep glucose candy handy."
+      },
+      {
+        "id": 94,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Follow up in outpatient department after 7 days with reports. Bring all current medicines."
+      },
+      {
+        "id": 95,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Wash hands with soap and water frequently. Avoid crowded places if feeling weak."
+      },
+      {
+        "id": 96,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Take T. Levocetirizine 5mg at bedtime for 5 days. May cause mild drowsiness."
+      },
+      {
+        "id": 97,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Use inhaler 2 puffs when wheezing occurs, up to 4 times in 24 hours. Seek urgent help if breathing remains hard."
+      },
+      {
+        "id": 98,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Eat light, non-spicy meals for 2 days. Avoid alcohol and smoking."
+      },
+      {
+        "id": 99,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Elevate injured foot on pillow while resting. Return immediately if toes turn pale or cold."
+      },
+      {
+        "id": 100,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "Complete full antibiotic course of 5 days even if feeling better in 2 days."
+      }
+    ]
+  },
+  "baseline_1_1_5b": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "avg_score": 0.4,
+    "peak_vram_gb": 2.88,
+    "seconds": 187.3,
+    "rows": [
+      {
+        "id": 1,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take 500 mg of paracetamol three times daily for three days."
+      },
+      {
+        "id": 2,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take 500 mg of amoxicillin three times a day for five days."
+      },
+      {
+        "id": 3,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Pantoprazole 40 mg once daily (OD) before breakfast."
+      },
+      {
+        "id": 4,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take cetirizine 10 mg once at night (HS) for itching."
+      },
+      {
+        "id": 5,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take ondansetron 4 mg as needed (SOS) for your nausea."
+      },
+      {
+        "id": 6,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Patient was referred to physical therapy (PT) after knee surgery for range-of-motion exercises."
+      },
+      {
+        "id": 7,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "INR (International Normalized Ratio) and Prothrombin Time (PT) were checked before changing the warfarin dose."
+      },
+      {
+        "id": 8,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.3333333333333333,
+        "pred": "c/o high temperature for two days, history of hypertension, discharged from OPD after five days."
+      },
+      {
+        "id": 9,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Take one tablet of Azithromycin each day for five days. Drink lots of water. Call right away if you have a fever higher than 102°F or your breathing gets worse."
+      },
+      {
+        "id": 10,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "हाँ, ये सुझावों का हिंदी में बदलाव आपको पूरा करने के लिए अच्छा है।\n\nत्रितीय दिनों (TDS) में चार दिनों (x 3) परेक्समिटम 500 मिश्रण भरा जाओ। अधिक चार धागे चा�"
+      },
+      {
+        "id": 11,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Azithromycin 500 mg twice daily (2x/day) for 3 days starting from breakfast."
+      },
+      {
+        "id": 12,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take 120 mg of paracetamol every 5 mL three times daily for 3 days to reduce fever."
+      },
+      {
+        "id": 13,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Montelukast 10 mg once at night (HS) for 14 days."
+      },
+      {
+        "id": 14,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Diclofenac 50 mg as needed (SOS) for severe pain, maximum once daily (BD)."
+      },
+      {
+        "id": 15,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Domperidone 10 mg as needed (PRN) before lunch for nausea."
+      },
+      {
+        "id": 16,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Eye drops containing Moxifloxacin at 0.5%, one drop each time, three times a day (QID), applied to the left eye for seven days."
+      },
+      {
+        "id": 17,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.3333333333333333,
+        "pred": "c/o - causes of symptoms\nh/o - history of illness\nr/v - referred to (patient discharged)"
+      },
+      {
+        "id": 18,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.3333333333333333,
+        "pred": "The patient has type 2 diabetes mellitus (T2DM), taking glimepiride 2 mg once daily (OD). Their blood pressure is 130/84 mmHg."
+      },
+      {
+        "id": 19,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.5,
+        "pred": "Patient is doing well after discharge. Advice to take care at home following surgery."
+      },
+      {
+        "id": 20,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.6666666666666666,
+        "pred": "The injection of ceftriaxone 1 gram intravenously (IV) twice daily (BD) for three days in the hospital has been changed to oral medication."
+      },
+      {
+        "id": 21,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "CBC showed multiple myeloma (MM) with blast cells; hematology consult placed."
+      },
+      {
+        "id": 22,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Patient has multiple sclerosis (MS) with optic neuritis and a pattern of disease that comes back and goes away (relapsing-remitting course)."
+      },
+      {
+        "id": 23,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "The abbreviation \"CA\" stands for \"cancer.\" The patient has a suspicious mass in their breast that was detected through a mammogram. A biopsy is planned to confirm if there's cancer present."
+      },
+      {
+        "id": 24,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Serum calcium level is 9.4 milligrams per deciliter (mg/dL), which is within the normal range. Normal phosphate levels were also found to be appropriate for today's assessment."
+      },
+      {
+        "id": 25,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "The abbreviation \"RA\" stands for Rheumatoid Arthritis. The sentence means that there is an indicator of this condition (positive for the rheumatoid factor), along with symptoms such as morning joint stiffness lasting for about 45 minutes."
+      },
+      {
+        "id": 26,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take 5 mg of T. Amlodipine once daily (OD) in the morning. Check your blood pressure weekly. If you have a very bad headache or chest pain, call your doctor right away."
+      },
+      {
+        "id": 27,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Keep your bandage clean and dry. Change it every 2 days. Call right away if the skin around the cut gets red or yucky stuff comes out of the wound."
+      },
+      {
+        "id": 28,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Take this medicine called Salbutamol two puffs whenever you feel your chest is tight or wheezing. You can use it as many times as needed during the day. If your breathing gets really hard even after taking the medicine, go see a doctor right away."
+      },
+      {
+        "id": 29,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "आपको दूध मेटमिफिन का 500 मिलियन पाउडर बीडबी (बीडबी = बार एक बार) से भरा हुआ जल चयन करें। आपको अपने खाने के बाद इसे खाकर ध्वज तक डालें। शुभ रक्षा!"
+      },
+      {
+        "id": 30,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "स्वादिष्ट र कुछ सुरक्षा पानी पाएँ। अपने शरीर में तड़ित जोड़ना नहीं। यदि आपका तड़ित बढ़ा हो तब इसके लिए चलें।"
+      },
+      {
+        "id": 31,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Cefixime 200 mg twice daily (BD) for 5 days, taken with food."
+      },
+      {
+        "id": 32,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Pantoprazole 40 mg taken once daily (OD) on an empty stomach in the morning."
+      },
+      {
+        "id": 33,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Levo-CTZ 5 mg at bedtime (HS) for 7 days"
+      },
+      {
+        "id": 34,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Paracetamol 650mg as needed (SOS) for fever above 100.4°F, maximum duration of use is 24 hours (TDS)."
+      },
+      {
+        "id": 35,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take 20 mg of omeprazole three times daily (TID), one hour before your morning meal and evening meal."
+      },
+      {
+        "id": 36,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Atorvastatin 20 mg taken before bedtime (HS) every day."
+      },
+      {
+        "id": 37,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take Ambroxol syrup 5 mL three times daily (TDS) for 5 days to help with your cough."
+      },
+      {
+        "id": 38,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take dicyclomine 10 mg as needed (SOS) for your abdominal pain."
+      },
+      {
+        "id": 39,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Telmisartan 40 mg taken once daily (OD) in the morning."
+      },
+      {
+        "id": 40,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Ear drops ofloxacin 0.3% 3 drops three times daily (TID) in right ear five times a day for five days"
+      },
+      {
+        "id": 41,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Metformin XR 1000 mg taken once daily (OD) with dinner."
+      },
+      {
+        "id": 42,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.5,
+        "pred": "T. Take tramadol as needed (PRN) for severe pain, don't take more than once every 4 hours (QID)."
+      },
+      {
+        "id": 43,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Folic Acid 5mg twice a day (2x/day) every day for 30 days."
+      },
+      {
+        "id": 44,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Apply diclofenac gel twice daily (BD) to the affected knee for seven days."
+      },
+      {
+        "id": 45,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Lorazepam 0.5 mg every night (HS) if having trouble sleeping."
+      },
+      {
+        "id": 46,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Ranitidine 150 mg twice daily (2x/day) before meals for 10 days."
+      },
+      {
+        "id": 47,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take prednisolone 10 mg three times daily for three days, then gradually reduce the dose over time."
+      },
+      {
+        "id": 48,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take ibuprofen 400 mg as needed (SOS) with your next meal for body pain."
+      },
+      {
+        "id": 49,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Clopidogrel 75 mg once daily (OD)"
+      },
+      {
+        "id": 50,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Take ondansetron 4 mg three times daily (TID) for two days for nausea/vomiting."
+      },
+      {
+        "id": 51,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "Patient (PT) began treatment in the ward for chest physiotherapy following pneumonia."
+      },
+      {
+        "id": 52,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Prothrombin Time (PT) and International Normalized Ratio (INR) were found to be elevated."
+      },
+      {
+        "id": 53,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "The patient has had three days of loose stools. There are no signs of dehydration. The doctor recommends the patient to be discharged after two more days."
+      },
+      {
+        "id": 54,
+        "task": "abbreviation_disambiguation",
+        "score": 0.3333333333333333,
+        "pred": "The patient has chronic kidney disease (k/c/o), high blood pressure (HTN), and coronary artery disease (CAD) being managed medically. They are stable upon discharge."
+      },
+      {
+        "id": 55,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "Post laparoscopic cholecystectomy; diet advanced to soft solids."
+      },
+      {
+        "id": 56,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Abdominal ultrasound (US) revealed gallstones but no acute inflammation of the gallbladder."
+      },
+      {
+        "id": 57,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Blood pressure (BP) is 160 over 100 millimeters of mercury (mmHg) upon admission; began taking blood pressure-lowering medication."
+      },
+      {
+        "id": 58,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "ABG stands for Arterial Blood Gas. It shows that there is mild acidity in the blood. We need to check it again after 6 more hours."
+      },
+      {
+        "id": 59,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Electrocardiogram (ECG) shows normal heart rhythm without any sudden changes in the electrical activity of the heart."
+      },
+      {
+        "id": 60,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "The chest X-ray (CXR) shows a normal pattern on the anterior-posterior (PA) view with no signs of consolidation or fluid around the lungs."
+      },
+      {
+        "id": 61,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "Diabetes Mellitus Type 2 (DM2) with an HbA1c of 8.4%. Advised to follow up at OPD for further management."
+      },
+      {
+        "id": 62,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "The child has had asthma since they were young. They use a metered dose inhaler (MDI) with budesonide to control their breathing."
+      },
+      {
+        "id": 63,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Liver function tests (LFTs) and renal function tests (RFTs) were within normal limits before discharge."
+      },
+      {
+        "id": 64,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "The Complete Blood Count (CBC) test results show that the Hemoglobin (Hb) level is 11.2 grams per deciliter (g/dL), White Blood Cells (WBC) count is 7,800 cells per microliter (uL), and Platelet count is 2.4 million cells per microliter (uL)."
+      },
+      {
+        "id": 65,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "The abbreviation \"r/v\" stands for \"return to work.\" The patient should return to their usual activities after two days of URI symptoms. If they have a fever, they should see a doctor again."
+      },
+      {
+        "id": 66,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Urinary tract infection (UTI) was identified; began taking oral antibiotics based on the results from the sensitivity test."
+      },
+      {
+        "id": 67,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Shortness of breath (SOB) is getting worse with physical activity for one week; see a cardiologist."
+      },
+      {
+        "id": 68,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "The nausea/vomiting (N/V) symptoms have subsided after taking antiemetic medication. The patient is now able to tolerate eating through their mouth."
+      },
+      {
+        "id": 69,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "General anesthesia was administered at admission; the tube was removed smoothly after four hours."
+      },
+      {
+        "id": 70,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Follow-up (F/U) scheduled at the Outpatient Department (OPD) for sutures to be removed after 7 days from surgery."
+      },
+      {
+        "id": 71,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Take T. Cefixime (a medicine to fight infections) twice a day for 5 days, with food each time. Finish all doses. If you get a red spot on your skin or swelling around your face, tell someone right away."
+      },
+      {
+        "id": 72,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Keep your wound clean but dry for 48 hours. Don't put it in water or soap. If you're very sick with a high temperature or see bad-smelling stuff coming out of it, go to the doctor right away."
+      },
+      {
+        "id": 73,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take Pantoprazole 40 mg once daily (OD) before your morning meal for 14 days. Don't eat spicy or greasy food."
+      },
+      {
+        "id": 74,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Drink the special drink right away after you have diarrhea. Go back to the doctor if you can't keep liquids down or feel lightheaded when you stand up."
+      },
+      {
+        "id": 75,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Check your blood sugar before eating two times each week. Take 500 mg of metformin with your food every day. If you feel sweaty, shaky, or confused, see a doctor right away."
+      },
+      {
+        "id": 76,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Rest your leg on a pillow so it's higher than your heart. Take short walks every two hours when you're awake. If you feel any swelling in your calf or chest pain, go back to the doctor right away."
+      },
+      {
+        "id": 77,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Use salt water spray in your nose twice a day for five days. Don't blow your nose too hard. If you have a very bad headache or can't see well, tell a doctor right away."
+      },
+      {
+        "id": 78,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Take T. Paracetamol (a medicine to make you feel better) if your temperature is more than 100.4°F (that's hot!). You can take it up to three times in one day, but don't take too much. If you're feeling sick, talk to a grown-up right away."
+      },
+      {
+        "id": 79,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Eat easy-to-digest food like mashed potatoes or noodles for 3 days. Drink lots of water. Go back to the doctor right away if you have very bad tummy ache or see red stuff in your poop."
+      },
+      {
+        "id": 80,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Take T. Atorvastatin 10 mg at bedtime each night. Come back to the doctor's office for another blood test after six weeks."
+      },
+      {
+        "id": 81,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "After eating, rinse your mouth with warm salt water. Don't eat anything too hot or crunchy for the next two days."
+      },
+      {
+        "id": 82,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Apply the medicine drops into your right eye once every hour (QID) for seven days. Wait five minutes before putting another drop in both eyes."
+      },
+      {
+        "id": 83,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Wear a special belt around your waist to help you walk more easily for two whole weeks. Take it off at night so you can sleep comfortably. If you feel any strange feelings like pins and needles, let someone know right away."
+      },
+      {
+        "id": 84,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Follow your doctor's advice for another week at the hospital. Bring all of your medicine to the next visit."
+      },
+      {
+        "id": 85,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Avoid picking up things that weigh more than 5 pounds for 4 weeks. If you see an opening where your skin was cut or if there's too much blood coming out, go back to the doctor right away."
+      },
+      {
+        "id": 86,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "आपको इन सूचियों को हिंदी में सरल रूप में पुष्टि करना है।\n\nत्रिज्यातील चिकित्सक ने आपको लगभग अपने दिए गए विषयों को बताया है:\n\n- त्रिज्यातील चिकित्सक ने आ"
+      },
+      {
+        "id": 87,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "आपको लाभीय स्ट्रॉट के बाद पानी चमकना होगा। तुम अपने मुख्य विशेषताओं को जल्द ही आराम स्थल में रखें। तुम फेफड़ों में गर्मी का और अधिक गर्मी इसके बाद खुश"
+      },
+      {
+        "id": 88,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "आपको तेल पानिप्रोटेसिव (T. Pantoprazole) का 40 मिशन प्रति दिन बारी-बारी से पहले आयरंगा। अपने खाने के बाद इसे भरा जाएँ। गर्म और चुंबकीय खाने का उपयोग छूटें।"
+      },
+      {
+        "id": 89,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "तरह की घोड़ा चमकने और गंधन से बचाएं। प्रत्येक 2 दिन में रद्द करें। अपने जल्द ही शाम के लिए उसे खुशित करें यदि छोटी भूख या फैले टाड़ा आए।"
+      },
+      {
+        "id": 90,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "आपको तैरा आटोवस्टेनियन के 10 मिलियन प्रति हाई सीडी (HS) दूषण की जगह भरेगा। इसे बदलना अपने चुनाव के लिए नहीं।"
+      },
+      {
+        "id": 91,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "आपको बी प्रति सप्ताह एक बार देखना है। अमलोडिपिनी 5 मिलियन डिग्री शुभ कोशिका मध्ये वर्षिक भएको। चेस्ट पेंसिल या जटिल आंखेमुळे उतने समय ध्यान करके इसे �"
+      },
+      {
+        "id": 92,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "पानी का अधिक महत्वपूर्ण होना। दबाव परेशानी के संदेह के लिए त. परेटमाइल 500 मिडीट्रोस (एस) जलाओ।"
+      },
+      {
+        "id": 93,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "दूध और मछली के समय सेवानिवृत्ति का अवसर नहीं होना। ग्लैकोसियन चीज़ के साथ खाएं।"
+      },
+      {
+        "id": 94,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "सेवा शामिल करें और पहले से 7 दिनों में डॉक्टर की समुदाय के बारे में जाँच करें। आपके अब ही मेंट्रोफैक्स भी खरीदें।"
+      },
+      {
+        "id": 95,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "स्वादिष्ट और पानी का उपयोग करें। अनुभव गंध में जैसे भी बहुत खुश होने से इनकार करें।"
+      },
+      {
+        "id": 96,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "हाँ, ये स्थिति को हिंदी में बदलने का प्रयास करता है।\n\nहालांकि, आपको इसमें अधिक जानकारी दी गई है और उसका विशेष ध्यान चाहिए:\n\n- ट. लेवोचेटिटिरिसिन (T. Levocetir"
+      },
+      {
+        "id": 97,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "आपको इन्हर का प्रयोग 2 गुंजी से होते मामलों में करना चाहिए। यह दूसरे शतक में 4 बार करना चाहिए। अगर खड़ी जाती है तब आगे निकलना चाहिए।"
+      },
+      {
+        "id": 98,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "आपको दिन के बाद अच्छी माँग लें। आपको खुला पानी और संसाधन भरे मार्गों का उपयोग नहीं करें। हाइड्रोजन और चमकता के तैयारी नहीं करें।"
+      },
+      {
+        "id": 99,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "यदि तिसरे हाथ को पैली पेड़ से बढ़ाएं। यदि तिसरे हाथ की ओर लगा जाए या गुजर रहा है, तब आपसे मुख्य देखें।"
+      },
+      {
+        "id": 100,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "अपने अर्धकालीन कोटि का पूरा संयोजन करें, यहाँ हमेशा दिन।"
+      }
+    ]
+  },
+  "baseline_2_7b": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "avg_score": 0.732,
+    "peak_vram_gb": 5.57,
+    "seconds": 365.5,
+    "rows": [
+      {
+        "id": 1,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "TDS means \"three times a day.\" So, the instruction is for the patient to take Paracetamol 500mg three times a day for 3 days."
+      },
+      {
+        "id": 2,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "Cap. Amoxicillin 500mg twice a day (BD) for 5 days"
+      },
+      {
+        "id": 3,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Pantoprazole 40mg once a day before breakfast"
+      },
+      {
+        "id": 4,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Cetirizine 10mg every night if itching"
+      },
+      {
+        "id": 5,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Ondansetron 4mg if needed for nausea"
+      },
+      {
+        "id": 6,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Patient referred to physical therapy (PT) after knee surgery for range-of-motion exercises."
+      },
+      {
+        "id": 7,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "PT stands for \"Prothrombin Time.\" \n\nThe sentence means: INR and Prothrombin Time values were reviewed before changing the warfarin dose."
+      },
+      {
+        "id": 8,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.3333333333333333,
+        "pred": "- c/o: complaint of\n- h/o: history of\n- r/v: referred from\n\nClinical text: complaint of fever for 2 days, history of high blood pressure, referred from OPD after 5 days."
+      },
+      {
+        "id": 9,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take one tablet of Azithromycin 500mg each day for 5 days. Drink lots of water and other fluids. If your temperature goes above 102°F or if it's harder to breathe, come back to the doctor right away."
+      },
+      {
+        "id": 10,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "बुखार के लिए ताब. पारसेटमोल 500 मिलीग्राम त्रि-दिन तक दोहरा नहीं लें।"
+      },
+      {
+        "id": 11,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Azithromycin 500mg once a day x 3 days after breakfast"
+      },
+      {
+        "id": 12,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "Syp. Paracetamol 120mg/5mL 5mL three times a day (TDS) for 3 days for fever."
+      },
+      {
+        "id": 13,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Montelukast 10mg every night for 14 days"
+      },
+      {
+        "id": 14,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.5,
+        "pred": "T. Diclofenac 50mg if you have severe pain, but do not take it more than twice a day."
+      },
+      {
+        "id": 15,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Domperidone 10mg as needed before lunch if nausea"
+      },
+      {
+        "id": 16,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Eye drops Moxifloxacin 0.5% 1 drop 4 times a day in the left eye for 7 days."
+      },
+      {
+        "id": 17,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.3333333333333333,
+        "pred": "c/o productive cough for 4 days, no history of tuberculosis, results of chest X-ray available."
+      },
+      {
+        "id": 18,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.3333333333333333,
+        "pred": "k/c/o T2DM on T. Glimepiride 2mg OD; BP 130/84 mmHg\n\nExpanded:\nk/c/o: kept on taking\nT2DM: Type 2 Diabetes Mellitus\nOD: once daily\nBP: Blood Pressure"
+      },
+      {
+        "id": 19,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.5,
+        "pred": "Patient stable on discharge, advised post-appendectomy care at home."
+      },
+      {
+        "id": 20,
+        "task": "abbreviation_indian_shorthand",
+        "score": 0.3333333333333333,
+        "pred": "Inj. Ceftriaxone 1 gram given through a vein (IV) twice a day (BD) for 3 days in the ward, then switched to oral medication."
+      },
+      {
+        "id": 21,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "MS stands for \"microscopy,\" so the sentence means: \n\nCBC showed microscopic evidence of blast cells; hematology consult placed."
+      },
+      {
+        "id": 22,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Patient has multiple sclerosis (MS) with optic neuritis and a relapsing-remitting course."
+      },
+      {
+        "id": 23,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "CA stands for cancer. So, the sentence means: Cancer of the breast was found on the mammogram, and a biopsy is planned."
+      },
+      {
+        "id": 24,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Serum calcium (Ca) is 9.4 mg/dL and it is normal today."
+      },
+      {
+        "id": 25,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "RA stands for Rheumatoid Arthritis. So, the sentence means the patient tested positive for RA factor and experiences morning joint stiffness for 45 minutes."
+      },
+      {
+        "id": 26,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Amlodipine 5 mg every morning. Check your blood pressure once a week. If you get a really bad headache or chest pain, go see a doctor right away."
+      },
+      {
+        "id": 27,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Keep the bandage clean and dry. Change it every 2 days. If the redness spreads or if pus comes out of the wound, come back to the doctor right away."
+      },
+      {
+        "id": 28,
+        "task": "discharge_rewrite_english",
+        "score": 0.0,
+        "pred": "Use your Salbutamol inhaler when you have wheezing. Take 2 puffs each time you need it, but don't use it more than 4 times in one day. If your breathing is still hard after using the inhaler, go to the urgent care center right away."
+      },
+      {
+        "id": 29,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "बाहर से खाने के बाद तुम्हें T. मेटॉफर्मिन 500 mg दोहरी बार लेना है। ध्यान रखो, छोड़कर किसी भी खाने की बारी छोड़ो, तुम्हें डायबेट्स के दवाएं लेने की"
+      },
+      {
+        "id": 30,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "साँचे सपना का धूम्र लेना। पीने वाली पानी सफेद हो जाए। यदि बुखार 102°F से अधिक हो जाता है, तो तुरंत लौटें।"
+      },
+      {
+        "id": 31,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Cefixime 200mg twice a day (BD) for 5 days after food."
+      },
+      {
+        "id": 32,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Pantoprazole 40mg once daily on an empty stomach in the morning."
+      },
+      {
+        "id": 33,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Levocetirizine 5mg every night for 7 days"
+      },
+      {
+        "id": 34,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Paracetamol 650 mg if the fever is more than 100.4°F as needed (SOS), but do not give more than 3 times in a day (TDS)."
+      },
+      {
+        "id": 35,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "Cap. Omeprazole 20mg twice daily (BD), 30 minutes before breakfast and dinner."
+      },
+      {
+        "id": 36,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Atorvastatin 20mg every night daily"
+      },
+      {
+        "id": 37,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "Syp. Ambroxol 5 mL three times a day for 5 days for the cough."
+      },
+      {
+        "id": 38,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Dicyclomine 10mg if you have abdominal pain."
+      },
+      {
+        "id": 39,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Telmisartan 40mg once a day in the morning"
+      },
+      {
+        "id": 40,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "Ear drops Ofloxacin 0.3% 3 drops three times a day (TDS) in the right ear for 5 days."
+      },
+      {
+        "id": 41,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Metformin XR 1000mg once a day with dinner"
+      },
+      {
+        "id": 42,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.5,
+        "pred": "T. Tramadol 50mg as needed (PRN) for severe pain, but do not give more than 4 times in a day (QID)."
+      },
+      {
+        "id": 43,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Folic Acid 5mg once a day daily x 30 days\n\nIn this context, \"OD\" stands for \"once a day.\""
+      },
+      {
+        "id": 44,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "Gel Diclofenac apply twice a day over the affected knee for 7 days."
+      },
+      {
+        "id": 45,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "HS means \"as needed.\" So the sentence becomes:\n\nT. Lorazepam 0.5mg as needed if insomnia."
+      },
+      {
+        "id": 46,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Ranitidine 150mg twice a day before meals for 10 days."
+      },
+      {
+        "id": 47,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "TDS means \"three times a day.\" So, the instruction is to take Prednisolone 10mg three times a day for 3 days, and then reduce the dosage gradually."
+      },
+      {
+        "id": 48,
+        "task": "abbreviation_indian_dosing",
+        "score": 0.0,
+        "pred": "T. Ibuprofen 400mg if needed after food for body ache"
+      },
+      {
+        "id": 49,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "T. Clopidogrel 75mg once a day daily"
+      },
+      {
+        "id": 50,
+        "task": "abbreviation_indian_dosing",
+        "score": 1.0,
+        "pred": "TDS means \"three times a day.\" So, the instruction is to take Ondansetron 4mg three times a day for 2 days to help with vomiting."
+      },
+      {
+        "id": 51,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "PT stands for \"Physical Therapy.\" Physical Therapy started in the ward for chest physiotherapy after pneumonia."
+      },
+      {
+        "id": 52,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "PT stands for \"Prothrombin Time.\" \n\nThe sentence means: A coagulation panel was ordered, and both the Prothrombin Time (PT) and INR (International Normalized Ratio) were elevated."
+      },
+      {
+        "id": 53,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "c/o loose motions for 3 days, no signs of dehydration, recovered after 2 days."
+      },
+      {
+        "id": 54,
+        "task": "abbreviation_disambiguation",
+        "score": 0.3333333333333333,
+        "pred": "Task: Expand the target abbreviation(s) [k/c/o, HTN, CAD] in context concisely and accurately.\n\nClinical text: k/c/o HTN and CAD on medical management; stable at discharge.\n\nExpanded:\n- k/c/o: kept on (continued on)\n- HTN: high blood pressure\n- CAD: coronary artery disease\n\nThe sentence means: The patient is continuing to be managed for high blood pressure and coronary artery disease with medications; the patient is stable enough to be discharged."
+      },
+      {
+        "id": 55,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "s/p means \"since/after.\" So, the sentence means: After having a laparoscopic cholecystectomy, the diet was advanced to soft solids."
+      },
+      {
+        "id": 56,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Abdominal ultrasound (US) showed gallstones without acute gallbladder inflammation."
+      },
+      {
+        "id": 57,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "BP stands for blood pressure. So, the sentence means:\n\nBlood pressure was 160/100 mmHg when the patient arrived; they started taking medicine to lower their blood pressure."
+      },
+      {
+        "id": 58,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "ABG (Arterial Blood Gas) showed mild metabolic acidosis; repeat ABG in 6 hours."
+      },
+      {
+        "id": 59,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "ECG (electrocardiogram) showed normal sinus rhythm with no acute ST changes."
+      },
+      {
+        "id": 60,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "CXR (Chest X-ray) PA view clear; no consolidation or pleural effusion."
+      },
+      {
+        "id": 61,
+        "task": "abbreviation_disambiguation",
+        "score": 0.5,
+        "pred": "DM2 (Diabetes Mellitus Type 2) with HbA1c 8.4%; advised diet, exercise, and OPD (Outpatient Department) follow-up."
+      },
+      {
+        "id": 62,
+        "task": "abbreviation_disambiguation",
+        "score": 0.5,
+        "pred": "Task: Expand the target abbreviation(s) [h/o, MDI] in context concisely and accurately.\n\nClinical text: h/o asthma since childhood; using MDI Budesonide daily.\n\nExpanded: \n- h/o means \"history of\"\n- MDI stands for \"metered dose inhaler\""
+      },
+      {
+        "id": 63,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "LFT (Liver Function Tests) and RFT (Renal Function Tests) were within normal limits prior to discharge."
+      },
+      {
+        "id": 64,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "CBC (Complete Blood Count) showed Hb (Hemoglobin) 11.2 g/dL, WBC (White Blood Cells) 7,800/uL, and platelets 2.4 lakh/uL."
+      },
+      {
+        "id": 65,
+        "task": "abbreviation_disambiguation",
+        "score": 0.0,
+        "pred": "URI symptoms for 2 days; symptomatic care advised, return if fever."
+      },
+      {
+        "id": 66,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "UTI (urinary tract infection) diagnosed; started oral antibiotics based on the sensitivity report."
+      },
+      {
+        "id": 67,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Shortness of breath on exertion for 1 week; a cardiology review is advised."
+      },
+      {
+        "id": 68,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "N/V resolved after antiemetic therapy; tolerating oral feeds.\n\nExpanded: Nausea and vomiting (N/V) stopped after taking medicine to prevent it (antiemetic therapy), and the patient is able to eat food by mouth now."
+      },
+      {
+        "id": 69,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "GA stands for \"General Anesthesia.\" On admission, the patient was under general anesthesia; they were extubated smoothly after 4 hours."
+      },
+      {
+        "id": 70,
+        "task": "abbreviation_disambiguation",
+        "score": 1.0,
+        "pred": "Follow-up in the surgical outpatient department (OPD) after 7 days for suture removal."
+      },
+      {
+        "id": 71,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Cefixime 200 mg by mouth after each meal, two times a day for 5 days. Make sure to finish all the medicine. If you get a rash or your face swells, come back to the doctor right away."
+      },
+      {
+        "id": 72,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Keep the wound dry for 48 hours. Do not take baths during this time. If you have a fever higher than 101°F or if the wound starts to look really yucky with bad fluid coming out of it, go see a doctor right away."
+      },
+      {
+        "id": 73,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Pantoprazole 40 mg once a day before breakfast for 14 days. Also, avoid eating spicy and oily foods."
+      },
+      {
+        "id": 74,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Drink water or special rehydration fluid after each time you have loose stools. If you cannot keep fluids down or feel dizzy when you stand up, go back to the doctor right away."
+      },
+      {
+        "id": 75,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Check your blood sugar level before eating breakfast two times each week. Take T. Metformin 500 mg with each meal, morning and afternoon. If you have any of these symptoms—sweating, shaking, or feeling confused—go see a doctor right away."
+      },
+      {
+        "id": 76,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Rest your legs by putting them up on a pillow when you sit. Walk for a short time every 2 hours while you are awake. If you feel any calf swelling or chest pain, come back right away."
+      },
+      {
+        "id": 77,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Use nasal saline spray every day for 5 days. Do not blow your nose too hard. If you get a really bad headache or your vision changes, see a doctor right away."
+      },
+      {
+        "id": 78,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Paracetamol 650 mg if your temperature goes above 100.4°F. You can take it up to 3 times in one day, but do not take more than that in 24 hours."
+      },
+      {
+        "id": 79,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Eat soft foods that are easy to digest for the next 3 days. Drink lots of water. If you have really bad belly pain or see blood in your poop, come back to the doctor right away."
+      },
+      {
+        "id": 80,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take T. Atorvastatin 10 mg every night before bed. We will ask you to come back to the clinic in 6 weeks for another blood test."
+      },
+      {
+        "id": 81,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "After eating, rinse your mouth with warm water that has a little bit of salt in it. For the next 2 days, don't eat very hot or hard foods."
+      },
+      {
+        "id": 82,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Take 1 drop of the eye medicine in your right eye 4 times a day for 7 days. Wait 5 minutes before putting in the next drop."
+      },
+      {
+        "id": 83,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Wear the support belt when you walk during the day for 2 weeks. Take it off when you sleep. If the numbness or tingling gets worse, see a doctor."
+      },
+      {
+        "id": 84,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Simple English rewrite: Go see the doctor again in 7 days with this discharge paper. Keep taking your current medicines until then."
+      },
+      {
+        "id": 85,
+        "task": "discharge_rewrite_english",
+        "score": 1.0,
+        "pred": "Avoid lifting anything heavy that weighs more than 5 kg for 4 weeks. If the cut where you had surgery opens up or if you start bleeding heavily, come back to the hospital right away."
+      },
+      {
+        "id": 86,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "तुम ताजा रोजों के बाद खाने के बाद T. सीफिक्सामिड 200 मिलीग्राम दोहरे दैनिक रूप से 5 दिन लेना चाहिए। यदि रस्वाद या डाकुआ गैर-स्वास्थ्यकारक लक्षण ह"
+      },
+      {
+        "id": 87,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "लहरे के बाद ORS पीना। यदि तापमान 102 डिग्री फेंक देता है या फिर वाहन भ्रम होता है, तो तुरंत लौटें और चिकित्सक से संपर्क करें।"
+      },
+      {
+        "id": 88,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "बाहर खाते से पहले टी. पंतोप्राजोले 40mg को एकदिवसीय (OD) लें और 14 दिन तक. भावी मसाला-मिश्रित खाने से बचें."
+      },
+      {
+        "id": 89,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "दौड़ने वाली बारी में देखाहट के लिए, धोखा और सुन्दर रखें। प्रत्येक 2 दिनों की अवधि में बदलें। यदि लाल रंग बढ़ जाता है या चम्मची भीड़ आए, तो तुरं"
+      },
+      {
+        "id": 90,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "बाहर से लेना है। टी. अटोरवस्ताइन 10 म्ग रात को एक बार प्रतिदिन लेना है। डॉक्टर की सलाह से बंद करने से बचें।"
+      },
+      {
+        "id": 91,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "बाहर निकले हुए बार-बार अपनी दिग्दर्शन रक्तचाप को जाँचें। सुबह 5 मिलिग्राम टी.अम्लोदिपिन T.OD को लें। यदि आपको घर्षण दर्द या भयानक बाढ़ आता है, तो च"
+      },
+      {
+        "id": 92,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "पानी का अच्छा और पर्याप्त लें। यदि आपके बुखार होता है, तो T. पाराक्सिटमोल 500 मिग्रेड जरूरी समय पर लें, अधिक से अधिक TDS तक।"
+      },
+      {
+        "id": 93,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "दाखिल रोग साबू के दवाएँ लेने की छुट्टी नहीं लें। ग्लूकोस की चामच ठीक हाथ में होनी चाहिए।"
+      },
+      {
+        "id": 94,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "रिहाई के बाद 7 दिनों के बाद ऑप्�डीट (OPD) में फॉलोअप करें और रिपोर्ट लाएं। अपनी सभी वर्तमान दवाओं को लाएं।"
+      },
+      {
+        "id": 95,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "साँचे और पानी से हाथ धोना चाहिए। अगर आपको कुशल लगता है, तो गुलाम या भीड़ के स्थानों से बचें।"
+      },
+      {
+        "id": 96,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "बाहर जा�ने से 5 दिनों तक T. लेवोसेटिरिजीन 5mg दोपर रात को लेना है। यह लगभग मानवांशिक गुस्सा भी ला सकता है।"
+      },
+      {
+        "id": 97,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "दूसरी बार अगर आपका घूसने का भीड़ नहीं आता, तो दवा (inhalear) से 2 पुफ़ लें। इसे एक दिन में अधिकसे 4 बार लें। अगर आपका खूब घूसने का भीड़ रहता है, �"
+      },
+      {
+        "id": 98,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "दो दिनों तक छोटे और लाल-चटनी से बचे भोजन करें। अल्कोहल और चबैक लेने से बचें।"
+      },
+      {
+        "id": 99,
+        "task": "discharge_rewrite_hindi",
+        "score": 1.0,
+        "pred": "उन्नत करें दर्दित पाय एक पिलॉन पर और थोड़ा शांत होने के लिए थोड़ा शांति का समय लें। अगर टॉज़ काले या ठंडे लगते हों, तो तुरंत आपसे लौटें।"
+      },
+      {
+        "id": 100,
+        "task": "discharge_rewrite_hindi",
+        "score": 0.0,
+        "pred": "बुखार के दो दिनों से बेहतरीन होकर भी, 5 दिनों की अंटीबैक्टीरियल दवा को पूरा लीजिए।"
+      }
+    ]
+  }
+}

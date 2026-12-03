@@ -1,0 +1,615 @@
+{
+  "model_id": "Qwen2.5-1.5B-Instruct + LoRA",
+  "avg_score": 0.825,
+  "peak_vram_gb": 6.11,
+  "seconds": 295.3,
+  "by_task": {
+    "abbreviation_indian_dosing": 1.0,
+    "abbreviation_disambiguation": 0.815,
+    "abbreviation_indian_shorthand": 0.9,
+    "discharge_rewrite_english": 0.789,
+    "discharge_rewrite_hindi": 0.556
+  },
+  "rows": [
+    {
+      "id": 1,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "three times a day (Take Paracetamol 500mg three times a day for 3 days.)"
+    },
+    {
+      "id": 2,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "twice a day (Take Amoxicillin 500mg twice a day for 5 days.)"
+    },
+    {
+      "id": 3,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "once a day (Take Pantoprazole 40mg once a day before breakfast.)"
+    },
+    {
+      "id": 4,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "at bedtime (Take Cetirizine 10mg at bedtime if you itch.)"
+    },
+    {
+      "id": 5,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "when needed (Take Ondansetron 4 mg when needed for nausea.)"
+    },
+    {
+      "id": 6,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "physical therapy"
+    },
+    {
+      "id": 7,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "prothrombin time"
+    },
+    {
+      "id": 8,
+      "task": "abbreviation_indian_shorthand",
+      "score": 1.0,
+      "pred": "complains of, history of, review"
+    },
+    {
+      "id": 9,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Take one 500 mg Azithromycin tablet once a day for 5 days. Drink lots of water. Get medical help right away if your fever goes above 102°F or your breathing gets worse."
+    },
+    {
+      "id": 10,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "सोचने में तैयार होंगे क्यों तुरंत दिन में 3 बार सेफ़्ट डॉक्टर की गोली पड़े। अन्य डॉक्टर की गोलियाँ खाली रखें।"
+    },
+    {
+      "id": 11,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "once a day (Take Azithromycin 500mg once a day for 3 days after breakfast.)"
+    },
+    {
+      "id": 12,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "three times a day (Take Paracetamol 120 mg/5 mL 5 mL three times a day for 3 days for fever.)"
+    },
+    {
+      "id": 13,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "at bedtime (Take Montelukast 10mg at bedtime for 14 days.)"
+    },
+    {
+      "id": 14,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "when needed, twice a day (Take Diclofenac 50mg when needed for severe pain, maximum two times a day.)"
+    },
+    {
+      "id": 15,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "as needed (Take Domperidone 10mg as needed before lunch if you have nausea.)"
+    },
+    {
+      "id": 16,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "four times a day (Put 1 drop of Moxifloxacin 0.5% in the left eye four times a day for 7 days.)"
+    },
+    {
+      "id": 17,
+      "task": "abbreviation_indian_shorthand",
+      "score": 1.0,
+      "pred": "complains of, history of, review"
+    },
+    {
+      "id": 18,
+      "task": "abbreviation_indian_shorthand",
+      "score": 1.0,
+      "pred": "known case of, type 2 diabetes mellitus, once a day"
+    },
+    {
+      "id": 19,
+      "task": "abbreviation_indian_shorthand",
+      "score": 0.5,
+      "pred": "patient,术后 (post-appendectomy)"
+    },
+    {
+      "id": 20,
+      "task": "abbreviation_indian_shorthand",
+      "score": 1.0,
+      "pred": "injection, intravenous, twice a day"
+    },
+    {
+      "id": 21,
+      "task": "abbreviation_disambiguation",
+      "score": 0.0,
+      "pred": "myeloblasts (blast cells)"
+    },
+    {
+      "id": 22,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "multiple sclerosis"
+    },
+    {
+      "id": 23,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "cancer (of the breast)"
+    },
+    {
+      "id": 24,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "calcium"
+    },
+    {
+      "id": 25,
+      "task": "abbreviation_disambiguation",
+      "score": 0.0,
+      "pred": "rheumatoid factor"
+    },
+    {
+      "id": 26,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Take one 5 mg Amlodipine tablet once a day in the morning. Check your blood pressure weekly. Get emergency help right away if you get a very severe headache or chest pain."
+    },
+    {
+      "id": 27,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Keep your bandage clean and dry. Change it every 2 days. Get medical help right away if the redness spreads or pus comes out of the wound."
+    },
+    {
+      "id": 28,
+      "task": "discharge_rewrite_english",
+      "score": 0.0,
+      "pred": "Put one puff of Ventolin inhaler under your nose when you wheeze, up to 4 puffs in 24 hours. Get emergency help right away if your breathing gets harder after using it."
+    },
+    {
+      "id": 29,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "नाश्ते में लेंगी सौरमस्तिन की दवा दिन में 2 बार, अपनी दवा खाना न चोटः करें।"
+    },
+    {
+      "id": 30,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "सूज़ दर्द के बाद सेफ़ डालें। पैसा ज़्यादा चीज़ न पिएँ। यदि तुरंत तकनीशः 102°F से ऊपर आएँ तो तुरंत अस्पताल मर्ज़ीः।"
+    },
+    {
+      "id": 31,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "twice a day (Take Cefixime 200mg twice a day for 5 days after food.)"
+    },
+    {
+      "id": 32,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "once a day (Take Pantoprazole 40mg once a day empty stomach in the morning.)"
+    },
+    {
+      "id": 33,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "at bedtime (Take Levocetirizine 5 mg at bedtime for 7 days.)"
+    },
+    {
+      "id": 34,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "when needed (Take one 650 mg Paracetamol tablet when needed, three times a day.)"
+    },
+    {
+      "id": 35,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "twice a day (Take Omeprazole 20 mg twice a day 30 minutes before breakfast and dinner.)"
+    },
+    {
+      "id": 36,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "at bedtime (Take atorvastatin 20 mg at bedtime daily.)"
+    },
+    {
+      "id": 37,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "three times a day (Take Ambroxol syrup 5mL three times a day for 5 days for cough.)"
+    },
+    {
+      "id": 38,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "when needed (TOS)"
+    },
+    {
+      "id": 39,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "once a day (Take Telmisartan 40mg once a day in the morning.)"
+    },
+    {
+      "id": 40,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "three times a day (Take Ofloxacin 0.3% ear drops three times a day in the right ear for 5 days.)"
+    },
+    {
+      "id": 41,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "once a day (Take Metformin XR 1000 mg once a day with dinner.)"
+    },
+    {
+      "id": 42,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "as needed (Take tramadol 50 mg as needed for severe pain, not to exceed four times a day.), four times a day (Take tramadol 50 mg as needed for severe pain, not to exceed four times a day.)"
+    },
+    {
+      "id": 43,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "once a day (Take one 5 mg Folic Acid tablet once a day for 30 days.)"
+    },
+    {
+      "id": 44,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "twice a day (Put gel of Diclofenac on the affected knee twice a day for 7 days.)"
+    },
+    {
+      "id": 45,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "at bedtime (Take Lorazepam 0.5 mg at bedtime if you have trouble sleeping.)"
+    },
+    {
+      "id": 46,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "twice a day (Take Ranitidine 150mg twice a day for 10 days.)"
+    },
+    {
+      "id": 47,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "three times a day (Take Prednisolone 10mg three times a day for 3 days then gradually reduce.)"
+    },
+    {
+      "id": 48,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "when needed (Take ibuprofen 400 mg when needed after food for body ache.)"
+    },
+    {
+      "id": 49,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "once a day (Take Clopidogrel 75mg once a day.)"
+    },
+    {
+      "id": 50,
+      "task": "abbreviation_indian_dosing",
+      "score": 1.0,
+      "pred": "three times a day (Take Ondansetron 4 mg three times a day for 2 days.)"
+    },
+    {
+      "id": 51,
+      "task": "abbreviation_disambiguation",
+      "score": 0.0,
+      "pred": "pulse rate (as it relates to heart rate)"
+    },
+    {
+      "id": 52,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "prothrombin time"
+    },
+    {
+      "id": 53,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "complains of, review"
+    },
+    {
+      "id": 54,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "known case of, hypertension, coronary artery disease"
+    },
+    {
+      "id": 55,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "status post (after)"
+    },
+    {
+      "id": 56,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "ultrasonography (ultrasound)"
+    },
+    {
+      "id": 57,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "blood pressure"
+    },
+    {
+      "id": 58,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "arterial blood gas"
+    },
+    {
+      "id": 59,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "electrocardiogram (as it stands alone without any preceding word, it refers to an electrocardiogram)"
+    },
+    {
+      "id": 60,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "chest X-ray (posteroanterior view)"
+    },
+    {
+      "id": 61,
+      "task": "abbreviation_disambiguation",
+      "score": 0.5,
+      "pred": "diabetes mellitus type 2, outpatient department"
+    },
+    {
+      "id": 62,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "history of, metered-dose inhaler"
+    },
+    {
+      "id": 63,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "liver function tests, renal function tests"
+    },
+    {
+      "id": 64,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "complete blood count, hemoglobin"
+    },
+    {
+      "id": 65,
+      "task": "abbreviation_disambiguation",
+      "score": 0.5,
+      "pred": "respiratory infection, review (when needed)"
+    },
+    {
+      "id": 66,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "urinary tract infection (understood as urinary tract infection from the clinical context provided.)"
+    },
+    {
+      "id": 67,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "shortness of breath"
+    },
+    {
+      "id": 68,
+      "task": "abbreviation_disambiguation",
+      "score": 0.0,
+      "pred": "nausea/vomiting"
+    },
+    {
+      "id": 69,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "grouparoo (for general anesthesia)"
+    },
+    {
+      "id": 70,
+      "task": "abbreviation_disambiguation",
+      "score": 1.0,
+      "pred": "follow-up, outpatient department"
+    },
+    {
+      "id": 71,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Take one 200 mg Cefixime tablet twice a day after food for 5 days. Finish all the medicine. Get medical help right away if you get a rash or swelling on your face."
+    },
+    {
+      "id": 72,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Keep the wound dry for 48 hours. Don't put it in water. Get medical help right away if your temperature goes above 101°F or you get an awful smell from the wound."
+    },
+    {
+      "id": 73,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Take one 40 mg Pantoprazole tablet once a day before breakfast for 14 days. Stay away from spicy and fatty foods."
+    },
+    {
+      "id": 74,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Drink your oral rehydration liquid after each loose stool. Get medical help right away if you cannot keep liquids down or feel dizzy when standing."
+    },
+    {
+      "id": 75,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Check your blood sugar before breakfast twice a week. Take one 500 mg Metformin tablet twice a day with food. Get medical help right away if you sweat, shake, or feel confused."
+    },
+    {
+      "id": 76,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Put your leg up higher with a pillow when sitting. Take short walks every 2 hours while awake. Get medical help right away if you feel swelling in your calf or chest pain."
+    },
+    {
+      "id": 77,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Put one bottle of salt water in your nose twice a day for 5 days. Don't blow your nose hard. Get medical help right away if you get a very bad headache or see things differently."
+    },
+    {
+      "id": 78,
+      "task": "discharge_rewrite_english",
+      "score": 0.0,
+      "pred": "Take one 650 mg Paracetamol tablet when needed for fever above 38.5°C, up to 3 times in 24 hours. Don't take more than the daily limit."
+    },
+    {
+      "id": 79,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Eat soft, easy-to-digest foods for 3 days. Drink lots of water. Get medical help right away if you get very severe stomach pain or see blood in your poop."
+    },
+    {
+      "id": 80,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Take one 10 mg Atorvastatin tablet at bedtime every night. Go back to the doctor for a blood test复查 in 6 weeks."
+    },
+    {
+      "id": 81,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Rinse your mouth with warm salt water after meals. Stay away from very hot or crunchy foods for 2 days."
+    },
+    {
+      "id": 82,
+      "task": "discharge_rewrite_english",
+      "score": 0.0,
+      "pred": "Put one drop in your right eye three times a day for 7 days. Wait 5 minutes between each drop."
+    },
+    {
+      "id": 83,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Wear a tight belt on your waist while you walk during the day for 2 weeks. Take it off at night. Get medical help right away if you feel numbness or tingling gets worse."
+    },
+    {
+      "id": 84,
+      "task": "discharge_rewrite_english",
+      "score": 0.0,
+      "pred": "See the outpatient clinic in one week with your discharge summary. Keep taking your medicines until then."
+    },
+    {
+      "id": 85,
+      "task": "discharge_rewrite_english",
+      "score": 1.0,
+      "pred": "Don't lift things weighing more than 5 kg for 4 weeks. Get medical help right away if your cut gets open or heavy bleeding starts."
+    },
+    {
+      "id": 86,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "खाना खाएँगे तुरंत दिलेकर कीजिए यदि आपने चकत्ते हों या प्रसन्नता फूल रहे।"
+    },
+    {
+      "id": 87,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "पेटन खाली सूज़ के बाद अपना यंग जल डालें। यदि तुरंत फेफड़ों पर चकत्ते हों या दवा दिखाएँ रखें तो तुरंत डॉक्टर के पास जाएँ।"
+    },
+    {
+      "id": 88,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "सिरप दिन में 1 बार, पैनल्ट्रिय़ोज 40 mg से लें। चमकीले और तरल खाना न खाएँ।"
+    },
+    {
+      "id": 89,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "खालील दस्त सुरक्षित और शरीर पूरा करते समय में बदलें। यदि चकत्ते या फ़्लैंड उठे हों तो तुरंत डॉक्टर के पास जाएँ।"
+    },
+    {
+      "id": 90,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "आपको दिन में सुबह 10 mg की गोली के पैरात पर अटोरवस्टाइन 10 mg की दवा ज़रूरत होगी। यदि बंदी रखना चाहते हों तो डॉक्टर की दिशा में जाएँ।"
+    },
+    {
+      "id": 91,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "सप्ताह में बैंक पेटर की गोली ज़रूरत से दिखाएँ। रोज़ सुबह Amlodipine 5 mg की गोली लें। यदि शरीर को चकत्ते हो या अचानक दर्द आएँ तो इसे डॉक्टर के पास दिखा�"
+    },
+    {
+      "id": 92,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "सूज़ दर्द के साथ अचानक सिरप लें। तुरंत दवा पानी की गहनता में बदलें।"
+    },
+    {
+      "id": 93,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "कृपया डॉटिसी सेट्टर को बंद न करें। असाइन में गुड़ियाँ खाते हुए दवा लें।"
+    },
+    {
+      "id": 94,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "सेफ़र्ट बाएँ से 7 दिनों तक डॉक्टर के पैराज़द् या रुकने से पहले लें। अपनी अब चली मedicine दिखाएँ।"
+    },
+    {
+      "id": 95,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "साफ़ दिन से बुखार की तरह हल्का थापँ लें। यदि आप खून जाएँ शकते हैं तो अपने बौद्ध गोली को बंद करें।"
+    },
+    {
+      "id": 96,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "सुबह और अधिकार से पहले दिन में लेफ़ोकेटिचित्तिज़ीन 5 mg की गोली लें। यह बहुत खूनी होंगी।"
+    },
+    {
+      "id": 97,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "बुखार आते之时 2 बूँदों में सिफारिश करें, 24 घंटों में 4 बार पहले नहीं। यदि खड़ा हो तो तुरंत डॉक्टर के पास जाएँ।"
+    },
+    {
+      "id": 98,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "2 दिनों तक सामान की बुखारः और अनैल्यास लें। खाना बढ़ावा दिन न जाएँ। धूप और मसाला न खाएँ।"
+    },
+    {
+      "id": 99,
+      "task": "discharge_rewrite_hindi",
+      "score": 1.0,
+      "pred": "सूजे हुए टखने पर कान को बैठकी गोली रखें। यदि चाँद अचानक सफ़ल और शंका फूलता है तो तुरंत डॉक्टर के पास जाएँ।"
+    },
+    {
+      "id": 100,
+      "task": "discharge_rewrite_hindi",
+      "score": 0.0,
+      "pred": "5 दिनों तक सभी कानून लेंपे असल्यास, तुरंत बँटा जाणे आणि खून चढवून दिल फूल घाव शकतात."
+    }
+  ]
+}
