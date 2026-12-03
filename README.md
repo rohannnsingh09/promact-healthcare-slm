@@ -39,7 +39,11 @@ Trained on 265 synthetic turns (`data/train_data.jsonl`) verified to have **0% o
 pip install torch transformers peft bitsandbytes accelerate gradio
 # Place extracted LoRA weights inside models/healthcare-slm-lora/
 python app.py
+```
 
+### Minimal Python Inference
+
+```python
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
 from peft import PeftModel
@@ -52,6 +56,8 @@ base = AutoModelForCausalLM.from_pretrained(
     device_map="auto"
 )
 model = PeftModel.from_pretrained(base, "models/healthcare-slm-lora").eval()
+```
 
-AI Tool Usage Disclosure
-AI coding assistance was used to scaffold evaluation harnesses, benchmark logging scripts, and the Gradio UI wrapper (app.py). All synthetic clinical examples, abbreviation rules, train/test leak verification checks, model hyperparameters, and error analyses were authored, verified, and executed directly by the author.
+## AI Tool Usage Disclosure
+
+AI coding assistance was used to scaffold evaluation harnesses, benchmark logging scripts, and the Gradio UI wrapper (`app.py`). All synthetic clinical examples, abbreviation rules, train/test leak verification checks, model hyperparameters, and error analyses were authored, verified, and executed directly by the author.
