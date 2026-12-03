@@ -33,15 +33,21 @@ Trained on 265 synthetic turns (`data/train_data.jsonl`) verified to have **0% o
 * `data/` — `train_data.jsonl` (training turns) and `test_set_100.json` (100-item benchmark)
 * `results/` — `baseline_results.json`, `finetuned_results.json`, `safety_results.json`, `efficiency_results.json`
 
-## Quickstart & Local Demo
+## Quickstart & Gradio Demo
 
-```bash
-pip install torch transformers peft bitsandbytes accelerate gradio
-# Place extracted LoRA weights inside models/healthcare-slm-lora/
-python app.py
+In a Google Colab notebook with a **T4 GPU** runtime, run:
+
+```python
+!git clone [https://github.com/rohannnsingh09/promact-healthcare-slm.git](https://github.com/rohannnsingh09/promact-healthcare-slm.git)
+%cd promact-healthcare-slm
+!pip install -q torch transformers peft bitsandbytes accelerate gradio
+# Extract healthcare-slm-lora.zip into models/healthcare-slm-lora/
+!python app.py
 ```
 
-### Minimal Python Inference
+Click the `https://xxxx.gradio.live` URL printed in the output to open the interactive web app.
+
+### Direct Python Loading (Optional)
 
 ```python
 import torch
@@ -53,10 +59,14 @@ tokenizer = AutoTokenizer.from_pretrained(model_id)
 base = AutoModelForCausalLM.from_pretrained(
     model_id,
     quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=torch.float16),
-    device_map="auto"
+    device_map="auto",
 )
 model = PeftModel.from_pretrained(base, "models/healthcare-slm-lora").eval()
 ```
+
+## AI Tool Usage Disclosure
+
+AI coding assistance was used to scaffold evaluation harnesses, benchmark logging scripts, and the Gradio UI wrapper (`app.py`). All synthetic clinical examples, abbreviation rules, train/test leak verification checks, model hyperparameters, and error analyses were authored, verified, and executed directly by the author.
 
 ## AI Tool Usage Disclosure
 
