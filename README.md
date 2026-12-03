@@ -67,7 +67,3 @@ model = PeftModel.from_pretrained(base, "models/healthcare-slm-lora").eval()
 ## AI Tool Usage Disclosure
 
 AI coding assistance was used to scaffold evaluation harnesses, benchmark logging scripts, and the Gradio UI wrapper (`app.py`). All synthetic clinical examples, abbreviation rules, train/test leak verification checks, model hyperparameters, and error analyses were authored, verified, and executed directly by the author.
-
-## AI Tool Usage Disclosure
-
-AI coding assistance was used to scaffold evaluation harnesses, benchmark logging scripts, and the Gradio UI wrapper (`app.py`). All synthetic clinical examples, abbreviation rules, train/test leak verification checks, model hyperparameters, and error analyses were authored, verified, and executed directly by the author.
