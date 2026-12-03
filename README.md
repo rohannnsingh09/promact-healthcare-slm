@@ -32,3 +32,26 @@ Trained on 265 synthetic turns (`data/train_data.jsonl`) verified to have **0% o
 ## Files
 * `data/` — `train_data.jsonl` (training turns) and `test_set_100.json` (100-item benchmark)
 * `results/` — `baseline_results.json`, `finetuned_results.json`, `safety_results.json`, `efficiency_results.json`
+
+## Quickstart & Local Demo
+
+```bash
+pip install torch transformers peft bitsandbytes accelerate gradio
+# Place extracted LoRA weights inside models/healthcare-slm-lora/
+python app.py
+
+import torch
+from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
+from peft import PeftModel
+
+model_id = "Qwen/Qwen2.5-1.5B-Instruct"
+tokenizer = AutoTokenizer.from_pretrained(model_id)
+base = AutoModelForCausalLM.from_pretrained(
+    model_id,
+    quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=torch.float16),
+    device_map="auto"
+)
+model = PeftModel.from_pretrained(base, "models/healthcare-slm-lora").eval()
+
+AI Tool Usage Disclosure
+AI coding assistance was used to scaffold evaluation harnesses, benchmark logging scripts, and the Gradio UI wrapper (app.py). All synthetic clinical examples, abbreviation rules, train/test leak verification checks, model hyperparameters, and error analyses were authored, verified, and executed directly by the author.
