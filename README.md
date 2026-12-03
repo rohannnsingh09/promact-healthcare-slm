@@ -4,7 +4,7 @@
 Fine-tuned `Qwen/Qwen2.5-1.5B-Instruct` with LoRA (`r=16`, `lora_alpha=32`, 18.46M trainable parameters / 1.18% of weights) to expand Indian clinical abbreviations and rewrite discharge instructions into plain English and Hindi completely offline under an 8 GB VRAM cap.
 
 ## Artifacts & Demo
-- **LoRA Adapter & 60s Demo Video (Google Drive):** `<PASTE_YOUR_SHARED_DRIVE_FOLDER_LINK_HERE>`
+- **LoRA Adapter & 60s Demo Video (Google Drive):** `https://drive.google.com/drive/folders/1YbLR2TBLXz-tyzztPn_ypDzu1GvmIKAE?usp=sharing`
 - **Documentation:** `docs/Model_Card.pdf` (1-page) and `docs/Technical_Report.pdf` (3-page)
 
 ## Benchmark (`data/test_set_100.json`)
@@ -54,6 +54,7 @@ unzip -oq healthcare-slm-lora.zip -d models/healthcare-slm-lora
 
 # Launch the interactive Gradio demo
 python app.py
+```
 
 ### Direct Python Loading (Optional)
 
@@ -66,7 +67,11 @@ model_id = "Qwen/Qwen2.5-1.5B-Instruct"
 tokenizer = AutoTokenizer.from_pretrained(model_id)
 base = AutoModelForCausalLM.from_pretrained(
     model_id,
-    quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=torch.float16),
+    quantization_config=BitsAndBytesConfig(
+        load_in_4bit=True,
+        bnb_4bit_quant_type="nf4",
+        bnb_4bit_compute_dtype=torch.float16,
+    ),
     device_map="auto",
 )
 model = PeftModel.from_pretrained(base, "models/healthcare-slm-lora").eval()
